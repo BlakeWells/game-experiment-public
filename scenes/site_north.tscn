@@ -1,0 +1,400 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/wall_site_north.png" id="2"]
+[ext_resource type="Script" path="res://scripts/window_light.gd" id="3"]
+[ext_resource type="Texture2D" path="res://art/site_tarp_blue.png" id="4"]
+[ext_resource type="Texture2D" path="res://art/site_tarp_grey.png" id="5"]
+[ext_resource type="Texture2D" path="res://art/site_panes.png" id="6"]
+[ext_resource type="Texture2D" path="res://art/site_cones.png" id="7"]
+[ext_resource type="Script" path="res://scripts/floor_gap.gd" id="8"]
+[ext_resource type="Texture2D" path="res://art/site_scaffold.png" id="9"]
+[ext_resource type="Texture2D" path="res://art/site_gas_bottles.png" id="10"]
+[ext_resource type="Texture2D" path="res://art/site_compressor.png" id="11"]
+[ext_resource type="Script" path="res://scripts/stash.gd" id="12"]
+[ext_resource type="Script" path="res://scripts/generator.gd" id="13"]
+[ext_resource type="Texture2D" path="res://art/site_plan_table.png" id="14"]
+[ext_resource type="Script" path="res://scripts/note.gd" id="15"]
+[ext_resource type="Texture2D" path="res://art/stair_door.png" id="16"]
+[ext_resource type="Script" path="res://scripts/room_door.gd" id="17"]
+[ext_resource type="Texture2D" path="res://art/exit_sign.png" id="18"]
+[ext_resource type="Script" path="res://scripts/pixel_light.gd" id="19"]
+[ext_resource type="Script" path="res://scripts/pixel_text.gd" id="20"]
+[ext_resource type="Texture2D" path="res://art/site_toilet.png" id="21"]
+[ext_resource type="Script" path="res://scripts/look_at.gd" id="22"]
+[ext_resource type="Texture2D" path="res://art/site_skip.png" id="23"]
+[ext_resource type="Texture2D" path="res://art/site_rubble_pile.png" id="24"]
+[ext_resource type="Texture2D" path="res://art/work_lamp.png" id="25"]
+[ext_resource type="Script" path="res://scripts/litter.gd" id="26"]
+[ext_resource type="Shader" path="res://shaders/sway.gdshader" id="27"]
+[ext_resource type="Shader" path="res://shaders/hang.gdshader" id="28"]
+
+[sub_resource type="ShaderMaterial" id="hang"]
+shader = ExtResource("28")
+
+[sub_resource type="ShaderMaterial" id="sway"]
+shader = ExtResource("27")
+
+[sub_resource type="ShaderMaterial" id="sway_fig"]
+shader = ExtResource("27")
+shader_parameter/strength = 1.8
+shader_parameter/speed = 0.7
+
+[node name="SiteNorth" type="Node2D"]
+visibility_layer = 15
+script = ExtResource("1")
+place_name = "Construction site"
+floor_number = 27
+width = 2100.0
+window_top = 116.0
+ceiling = 96.0
+city_y = 112.0
+reflection = 0.12
+haze = 1.5
+lamps_work_by_day = true
+power = false
+walk_from = 14.0
+walk_to = 2030.0
+gloom = 0.03
+city_x = 300.0
+daylight = 0.8
+glazed = false
+left_to = "res://scenes/site_west.tscn"
+near_things = PackedStringArray("cable 860", "cable 1500", "pipe 1330")
+
+[node name="Wall" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("2")
+centered = false
+position = Vector2(0, 0)
+
+[node name="Sky1" type="Node2D" parent="."]
+script = ExtResource("3")
+panes = PackedVector2Array(196, 330, 384, 624)
+open = 1.0
+
+[node name="Sky2" type="Node2D" parent="."]
+script = ExtResource("3")
+panes = PackedVector2Array(700, 852, 994, 1234)
+open = 1.0
+
+[node name="Sky3" type="Node2D" parent="."]
+script = ExtResource("3")
+panes = PackedVector2Array(1734, 2010)
+open = 1.0
+
+[node name="FromLeft" type="Marker2D" parent="."]
+position = Vector2(77, 316)
+
+[node name="Tarp1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("4")
+centered = false
+position = Vector2(92, 114)
+material = SubResource("hang")
+
+[node name="Tarp2" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("5")
+centered = false
+position = Vector2(856, 114)
+material = SubResource("hang")
+
+[node name="Panes" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("6")
+centered = false
+position = Vector2(210, 184)
+
+[node name="Barrier1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("7")
+centered = false
+position = Vector2(386, 257)
+
+[node name="Gap" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(522, 0)
+script = ExtResource("8")
+
+[node name="Barrier2" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("7")
+centered = false
+position = Vector2(640, 257)
+
+[node name="Scaffold" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("9")
+centered = false
+position = Vector2(716, 132)
+
+[node name="Gas" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("10")
+centered = false
+position = Vector2(874, 210)
+
+[node name="Compressor" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("11")
+centered = false
+position = Vector2(1000, 243)
+
+[node name="Stash1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1046, 270)
+script = ExtResource("12")
+what = "compressor"
+holds = PackedStringArray("electric_scrap")
+reach = 30.0
+label_at = Vector2(0, -40)
+grab = Vector2(44, 28)
+
+[node name="Generator" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1170, 274)
+script = ExtResource("13")
+
+[node name="Plans" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("14")
+centered = false
+position = Vector2(1286, 227)
+
+[node name="Stash2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1348, 262)
+script = ExtResource("12")
+what = "table with the plans"
+holds = PackedStringArray("cigarettes", "batteries", "water", "beans")
+reach = 36.0
+label_at = Vector2(0, -56)
+grab = Vector2(60, 36)
+
+[node name="NotePlans" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1424, 196)
+script = ExtResource("15")
+title = "From the site office"
+text = "ROOF ACCESS\nThe roof door is on a card\nlock since Monday. There is\nonly one card left.\nIt went to the NYPD post on\nfloor 20, Lt. Kowalski.\nAsk them. A crowbar does\nnothing to that frame."
+
+[node name="DoorUp" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("16")
+centered = false
+position = Vector2(1586, 132)
+
+[node name="ToRoofAccess" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1624, 200)
+script = ExtResource("17")
+where = "Go up to the roof door"
+leads_to = "res://scenes/roof_access.tscn"
+arrive_at = "FromSite"
+grab = Vector2(38, 80)
+mark_at = Vector2(22, 43)
+label_at = Vector2(0, -50)
+
+[node name="FromAbove" type="Marker2D" parent="."]
+position = Vector2(1624, 316)
+
+[node name="Sign" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("18")
+centered = false
+position = Vector2(1615, 112)
+
+[node name="Glow" type="Node2D" parent="."]
+position = Vector2(1624, 119)
+script = ExtResource("19")
+kind = 1
+color = Color(0.12, 0.62, 0.42, 1)
+energy = 0.62
+reach = 60.0
+needs_power = false
+
+[node name="SignRoof" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1676, 150)
+script = ExtResource("20")
+text = "ROOF"
+color = Color(0.722, 0.408, 0.227, 1)
+pixel_size = 2
+
+[node name="Toilet" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("21")
+centered = false
+position = Vector2(1490, 150)
+
+[node name="LookToilet" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1532, 220)
+script = ExtResource("22")
+verb = "Try the toilet"
+lines = PackedStringArray("Locked. From inside.", "I knock. Something in there knocks back, just as often.")
+reach = 26.0
+grab = Vector2(38, 70)
+label_at = Vector2(0, -60)
+
+[node name="Skip" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("23")
+centered = false
+position = Vector2(1880, 218)
+
+[node name="Stash3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1945, 262)
+script = ExtResource("12")
+what = "rubble skip"
+holds = PackedStringArray("slat", "scrap_metal", "glass_shard")
+reach = 44.0
+label_at = Vector2(0, -56)
+grab = Vector2(62, 36)
+
+[node name="Pile" type="Sprite2D" parent="."]
+visibility_layer = 3
+texture = ExtResource("24")
+centered = false
+position = Vector2(1700, 293)
+
+[node name="SiteLamp1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("25")
+centered = false
+position = Vector2(940, 204)
+
+[node name="SiteLamp1Light" type="Node2D" parent="."]
+position = Vector2(962, 214)
+script = ExtResource("19")
+color = Color(1, 0.86, 0.62, 1)
+kind = 1
+energy = 0.95
+reach = 170.0
+switched_on = true
+
+[node name="Cord1" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 480.0
+offset_top = 74.0
+offset_right = 481.0
+offset_bottom = 114.0
+color = Color(0.078, 0.090, 0.106, 1)
+
+[node name="Bulb1" type="ColorRect" parent="." groups=["needs_power"]]
+visibility_layer = 5
+offset_left = 478.0
+offset_top = 114.0
+offset_right = 483.0
+offset_bottom = 119.0
+color = Color(1, 0.86, 0.6, 1)
+
+[node name="Bulb1Light" type="Node2D" parent="."]
+position = Vector2(480, 117)
+script = ExtResource("19")
+color = Color(1, 0.8, 0.52, 1)
+energy = 0.85
+reach = 330.0
+shine = NodePath("../Bulb1")
+switched_on = true
+flicker = 0.3
+
+[node name="Cord2" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 1310.0
+offset_top = 74.0
+offset_right = 1311.0
+offset_bottom = 114.0
+color = Color(0.078, 0.090, 0.106, 1)
+
+[node name="Bulb2" type="ColorRect" parent="." groups=["needs_power"]]
+visibility_layer = 5
+offset_left = 1308.0
+offset_top = 114.0
+offset_right = 1313.0
+offset_bottom = 119.0
+color = Color(1, 0.86, 0.6, 1)
+
+[node name="Bulb2Light" type="Node2D" parent="."]
+position = Vector2(1310, 117)
+script = ExtResource("19")
+color = Color(1, 0.8, 0.52, 1)
+energy = 0.85
+reach = 330.0
+shine = NodePath("../Bulb2")
+switched_on = true
+
+[node name="Cord3" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 1690.0
+offset_top = 74.0
+offset_right = 1691.0
+offset_bottom = 114.0
+color = Color(0.078, 0.090, 0.106, 1)
+
+[node name="Bulb3" type="ColorRect" parent="." groups=["needs_power"]]
+visibility_layer = 5
+offset_left = 1688.0
+offset_top = 114.0
+offset_right = 1693.0
+offset_bottom = 119.0
+color = Color(1, 0.86, 0.6, 1)
+
+[node name="Bulb3Light" type="Node2D" parent="."]
+position = Vector2(1690, 117)
+script = ExtResource("19")
+color = Color(1, 0.8, 0.52, 1)
+energy = 0.85
+reach = 330.0
+shine = NodePath("../Bulb3")
+switched_on = true
+
+[node name="Litter1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(478, 306)
+script = ExtResource("26")
+kind = "cup"
+
+[node name="Litter2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(415, 318)
+script = ExtResource("26")
+kind = "paper"
+
+[node name="Litter3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(350, 305)
+script = ExtResource("26")
+kind = "rag"
+
+[node name="Litter4" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(761, 311)
+script = ExtResource("26")
+kind = "takeout"
+
+[node name="Litter5" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(897, 301)
+script = ExtResource("26")
+kind = "can"
+
+[node name="Litter6" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1257, 307)
+script = ExtResource("26")
+kind = "paper"
+
+[node name="Litter7" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(900, 306)
+script = ExtResource("26")
+kind = "cup"
+
+[node name="Litter8" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(782, 301)
+script = ExtResource("26")
+kind = "bottle"

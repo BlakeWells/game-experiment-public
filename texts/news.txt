@@ -1,0 +1,43 @@
+// NEWS. Everything in the News app of every computer comes from this file.
+// Lines that start with // are never shown. While there is no article, the app is empty.
+//
+// One article looks like this (without the // in front):
+//
+// # The headline
+// by: Who wrote it
+// date: Any words for the date
+// day: 3
+// The text. As long as you like. Every new line is a new paragraph.
+//
+// "by", "date" and "day" can be left out. With "day" the article only appears from that day of the game on.
+// The first article in this file is the first one in the list.
+
+# How to be evacuated
+by: U.S. Navy, Task Force Bataan
+date: Day 1
+day: 1
+EMERGENCY BROADCAST, sent to every computer in range, with or without a network. Issued by the Joint Maritime Evacuation Command aboard USS Bataan (LHD-5), New York Harbor. For all residents of New York City.
+
+All bridges, tunnels and highways are closed. Do not try to leave the city on foot or by car. All units are pulling back to the harbor. No rescue teams are being sent into buildings. Evacuation is by helicopter only, and only for people who signal from a roof.
+
+WHEN
+On any day, but only when you call us. Light a signal flare on your roof and a team lands there. It stays three days, searches the building floor by floor and flies out whoever it has cleared. Search flights go out on days 7, 14, 21 and 28, from 0600 to 2000. All aircraft are full on days 1 and 2. Until you can reach your roof, stay inside. Lock your door, keep quiet, save water.
+
+WHAT YOU NEED
+1. A signal flare. Light it on the roof. We respond to every flare we see, on any day and at any hour. It takes us one day to get a team to you. Do not wait on the roof. After a flare on a balcony the team comes to that door first. The city has given signal flares to every building over twenty floors. They are kept on the roof, in a red locker. Many of these cases have been opened by now.
+2. A photo ID. Have it in your hand when our team reaches you.
+Service members and contract pilots: call our team over the intercom and read out the number on your military ID. You are fetched first.
+You do not need a mask.
+
+WHEN WE REACH YOU
+At your door our personnel give their name, their branch and the hour. If any of the three is wrong, do not open.
+Stand still. Keep your hands where we can see them. Show your ID.
+Everyone is tested for infection. It takes a blood sample and one hour, one person at a time. You are tested in the order in which our team first saw you. Wait in line at the checkpoint and keep quiet. The aircraft has eight seats, and the crew needs some of them. When they are full it flies out and comes back for the others. The infected do not board. There are no exceptions, for family or for children.
+
+WITHOUT AN ID
+You will be told to stand still. You will be handcuffed and tested. If the test is clean, you will be released and ordered back to your apartment. Stay there. Anyone who leaves it again will be treated as hostile.
+
+Do not approach our personnel from behind. Do not run toward the aircraft.
+
+Joint Maritime Evacuation Command
+USS Bataan, New York Harbor

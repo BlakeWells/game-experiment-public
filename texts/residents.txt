@@ -1,0 +1,922 @@
+// Everybody in the building, for the list of residents and for Landing, the building's own network. See residents.gd.
+//
+// # Full name           For somebody with a career: # career <id>. Name and flat then come from the game.
+// room: 2401            The flat as it was before anybody moved. The game puts in the right number.
+//                       Or the scene of a flat that is dealt out, such as flat_family.
+// named: Leon           What the army has on its list. Leave it out for those who are not on it.
+// work: Photographer
+// status: At home       As the building manager last wrote it down.
+// age: 38               How old they are, and since: the year they moved in.
+// about: ...            Who they are, in one to three short sentences, as the manager would tell it. Without he or she for a career,
+//                       because that depends on who plays. Everybody needs these three (dev/residents looks), except moth.
+// heart: ...            What only a neighbour of many years knows. Shown nowhere right now.
+// wears: jeans boots    What they have on when they are still alive, see Civilians. Without it they never are. Clothes that are no
+//                       item, so that nobody finds them, are written with their place: top=school_blazer.
+// looks: crop dark      Hair and beard, one of Wardrobe.LOOKS that fits the body, and darker skin out of Wardrobe.SKINS. Either is enough, but old needs a head with a skin.
+// with_all: yes        Is only ever alive in a game in which everybody is, see Civilians.everybody.
+// medic: 0.7 | ... | ...  They may know how to dress wounds, see Medics: how likely that is in a game, what they say when they begin,
+//                       and where they learned it. Only for those whose work or story fits.
+// family: father        One of the Vances of 2202, see VanceFamily. up and down are the daughters, by the way they run.
+// body: old             man, woman, old or teen. says: what they say first, several with | in between.
+// -9: ...               A post. The number is the day in the game: 1 is the first day, -5 the last one with a network.
+//                       Later ones only show up once that day has come.
+// ?tomorrow: ...        A post with a date that cannot be right.
+
+# Leon Castell
+room: 2401
+named: Leon
+work: Photographer, retired
+status: At home, does not open
+age: 74
+since: 1983
+about: Took wedding pictures for forty years. Rosa in 2404 is his sister. Keeps his negatives in order and his door shut.
+heart: Rosa's brother. Changed his own lock after the war of the washing rota.
+body: old
+wears: cardigan slacks felt_shoes shirt_plain
+says: I don't take pictures any more. It likes pictures.
+-19: Forty years I took pictures of weddings. Today I took one of our hallway, because the light was good.
+-13: Same hallway, same hour. There is one person more than I remember.
+-11: Does anybody know the woman by the stairs? She is in the picture. She was not in the hallway.
+-8: Please stop asking me for the prints. I will not show them.
+-6: One roll left. I will not use the flash.
+2: A lovely picture of all of you. Hold still.
+
+# Nora Weiss
+room: 2403
+named: Nora
+work: Teaches at the primary school
+status: At home with two children
+age: 36
+since: 2016
+about: Teaches the second grade. Married to Jan. Two children, a boy and a girl.
+medic: 0.35 | I do this at school all the time. Sit down. | The school sends us to a first aid course. And my son climbs on everything.
+looks: ponytail
+heart: Good people. The boy counts the stairs out loud.
+body: woman
+wears: shirt_plain jeans sneakers
+-16: Lost: one brown bear, left ear missing, answers to a name we do not write down here. Please ring at 2403.
+-15: Bear found. He was in the lift. Thank you, Mr. Kowal.
+-12: Jan has gone to fetch his mother. If you see him on the stairs, tell him we have the chain on and he has to knock.
+-9: He knocked.
+-9: Please do not let anybody in for me. Not even if he says he is my husband.
+-5: The children are asleep. I am sitting at the door. If you are awake too, knock twice on the pipe.
+
+# Jan Weiss
+room: 2403
+work: Tram driver
+status: Away since the roads closed
+age: 39
+since: 2016
+about: Drives the tram on line 9. Married to Nora. Went to fetch his mother and never came back up.
+looks: moustache
+heart: Drove line 9. Never once late.
+-14: Line 9 ends at the river from today. Bring good shoes.
+-12: Leaving the car, going on foot. Back tomorrow evening.
+-9: I am home. They will not open. Can somebody tell my wife that it is me?
+-8: It is me.
+-7: It is me.
+3: It is me.
+
+# Priya Castell
+room: 2404
+named: Priya
+work: Nurse, Ward 6
+status: At home, looks after her mother
+age: 38
+since: 2011
+about: Works nights on Ward 6. Moved back in when her mother fell ill. Has a list of who needs which tablets.
+medic: 0.8 | I'm a nurse. Hold still. | I'm a nurse, nights on Ward 6. And at home I look after my mother.
+looks: brown
+heart: Brings me my tablets. Counts them twice.
+body: woman
+wears: scrubs scrub_trousers sneakers
+-18: If you have a fever, stay at home and ring me, room number and temperature. I will come after my shift.
+-12: I am not coming to fevers any more. I am sorry. Put a towel along the door and wait.
+-8: To the person who rings my bell at four every night: my mother is ill. Please.
+-6: Mama says there was a nice young man at the door who knew her name. Nobody was at the door.
+
+# Rosa Castell
+room: 2404
+named: Rosa
+work: Retired seamstress
+status: Ill, in bed
+age: 78
+since: 1979
+about: Sewed for half the building. Leon in 2401 is her brother. Hasn't left her bed since the spring.
+looks: bun brown
+heart: Born in 1947, like half the good things in this city.
+body: woman
+wears: shirt_plain cardigan slacks slippers
+says: I got out of bed for the first time since spring. Somebody had to look.
+with_all: yes
+-17: priya has shown me how this works. hello everybody. this is rosa
+-14: does somebody have a zip, 40 cm, brown. i pay with cake
+-7: paul came to sit with me in the night. he was so quiet. priya says he was on shift
+
+# Paul Castell
+room: 2404
+named: Paul
+work: Lift technician
+status: Reported twice, see note
+age: 42
+since: 2011
+about: Looks after the elevator and most things with a motor. Shares the flat with Priya and Rosa.
+looks: blackbeard brown
+heart: He owes me an umbrella.
+wears: work_shirt overalls boots
+says: The lift isn't out of order. It is resting.
+-15: The lift will be out of order until Thursday. I know what I said about last Thursday.
+-10: Lift stays where it is. That is not a repair, that is a decision. Take the stairs.
+-7: Somebody tell me why there is a chair in front of my own door.
+-6: Has anyone seen me today? Serious question. The man on 26 says I was just there.
+1: The lift works again. Come down and try it.
+
+# Lotta Lund
+room: 2406
+work: Bookkeeper
+status: Moved out in May, flat empty
+age: 51
+since: 2004
+about: Kept the books of three shops downstairs. Moved out to a ground floor with a garden.
+looks: pixie
+heart: She left her curtains. Who leaves such curtains?
+-120: Goodbye, everybody. New place, ground floor, with a garden. Come by for coffee.
+-6: Why do I get messages that I was seen in the lift? I live forty kilometres away.
+
+# Kit Marlow
+room: 2408
+named: Kit
+work: Student
+status: At home, never goes out
+age: 22
+since: 2022
+about: Third year at the university, all of it from this room. Has the spare key to the gate on the fire escape.
+looks: glasses
+heart: Rides a bicycle that goes nowhere. We all did, one way or another.
+body: man
+wears: red_hoodie sweatpants sneakers
+says: I never told it my name. I want you to know that.
+-18: 4,000 km. Same wall. New record.
+-14: question for the building: who is heron? says they live here. no heron on the bells
+-10: heron says i should come up. heron says 25. there is nobody called heron on 25
+-7: i never told heron my name
+-5: whoever puts the red key hook next to my door: i have it, i keep it, i am not coming out
+2: hi all, kit here :) going out tonight. who comes with me
+
+# Mira Sandoval
+room: 2501
+named: Mira
+work: Piano teacher
+status: At home
+age: 33
+since: 2018
+about: Teaches piano to children, never after 21:00. Friends with Walter in 2507.
+looks: crop brown
+heart: Plays Clementi at six. If she stops at bar nine, she is hungry.
+body: woman
+wears: tee_white cardigan slacks dress
+says: I haven't played a note. My hands do it by themselves at night.
+-19: Practising stops at 21:00, as agreed. Thank you for the kind note under my door. And for the unkind one.
+-12: No lessons this week. No lessons next week.
+-9: To the neighbour who plays along with me at night: you copy my mistake in bar nine. Please play your own.
+-8: I have not played since Sunday. I still hear it.
+
+# moth
+work: No such tenant
+status: Not on any list
+heart: There is somebody in 2502. I hear a kettle.
+-11: change your default passwords. all of you
+-9: i do not live here. i just look
+-6: it does not mind being seen. it minds being heard. put your shoes away
+-5: last one before the line goes. camera 2. do not look up at camera 2
+
+# Tomasz Zielinski
+room: 2504
+named: Tomasz
+work: Apprentice, Adler Locks
+status: Went out, not back
+age: 20
+since: 2023
+about: Second year with a locksmith. First flat of his own. Opens doors for neighbors who are locked out.
+looks: buzz
+heart: Opened my door with a hairpin when I was locked out. Blushed.
+-17: Locked out? 2504, second door. I do it for practice and for biscuits.
+-11: Shop is closed. I have the practice locks here. Fourteen of them. I can do nine.
+-8: Twelve of fourteen.
+-6: Somebody is working on my lock from outside. He is not bad. He is using my trick with the third pin.
+
+# Edwin Falk
+room: 2506
+named: Manager
+work: Building manager
+status: In office
+age: 61
+since: 1996
+about: Runs the building and writes this list. Has a key for every door but one.
+medic: 0.3 | I'm the first aid man of this building. Sit. | Somebody had to do first aid for the building. It said so on my own list.
+looks: blackbeard
+heart: Counts everything, except the hours of other people.
+wears: shirt suit slacks dress
+says: House rules still apply. No shouting in the halls.
+-20: House rules, again: no shoes, no boxes and no bicycles in the halls. This is a fire route.
+-13: The security gates on 23 close at 20:00 from today. Ask the guard for the key. Do not ask me.
+-11: Shutters stay down at night. No exceptions. No, not for you either.
+-7: The lift is out of order. The person in the lift is not from the company.
+-6: I am told to tell you: somebody broke the red locker on the roof open and took two signal flares. Bring them back. No questions. The third one stays up there, and so does the lock on that door.
+-5: Water will last as long as it lasts. Rent is due on the first.
+4: House rules: open when somebody knocks.
+
+# Walter Brenner
+room: 2507
+named: Walter
+work: Retired radio operator
+status: At home, on the radio
+age: 79
+since: 1975
+about: Radio operator at sea, then at the harbor. Lost his wife Ruth in March. Has food for a year.
+medic: 0.4 | I did this at sea. Hold still. | At sea. We had no doctor. I got one on the radio and did what he said.
+heart: Married 51 years. He still lays two plates.
+body: old
+wears: shirt_plain cardigan slacks slippers
+says: There is one channel left. I don't answer it.
+-18: Heard Lisbon tonight, clear as a bell. For those who are interested, I assume nobody.
+-13: Eleven stations fewer than on Monday.
+-9: Mira, the vent is open. Take the biscuits with you, they get stale in this air.
+-6: One channel left. It knows my call sign. It says it is Ruth. I have not answered yet.
+
+# Ruth Brenner
+room: 2507
+work: Died in March
+status: Remove from list
+age: 76
+since: 1975
+about: Walter's wife for 51 years. Cooked for the whole floor when the elevator was new and broken.
+looks: bun
+heart: She made the soup when we had no lift, the first time.
+-300: Soup in 2507 on Sunday. Bring a bowl and no opinions.
+-6: Walter, open the vent.
+1: Walter, it is cold in here. Open the vent.
+
+# Arthur Penrose
+room: 2508
+named: Arthur
+work: Retired postman
+status: At home, alone
+age: 77
+since: 1981
+about: Carried the mail on this street for 38 years. Married to Ellen. Watches birds from the balcony.
+looks: old_dark dark
+heart: Knows every letterbox in this street by its squeak.
+body: old
+wears: shirt_plain cardigan slacks felt_shoes
+says: Ellen said to keep it locked. I went out all the same.
+-16: The blackbird is back on the south ledge. That makes three.
+-10: They have kept Ellen in. For one night, they say.
+-7: Ellen, if you read this: I have locked the door like you said. I am all right. I have not eaten the good tin.
+-5: She is on the stairs and calls me Arthur. My wife has not called me Arthur since 1981.
+
+# Ellen Penrose
+room: 2508
+named: Ellen
+work: Retired teacher
+status: In hospital
+age: 75
+since: 1981
+about: Taught at the school around the corner. Married to Arthur. Taken to the hospital a week ago.
+looks: bun dark
+heart: Calls him Artie. Everybody knows that.
+-15: Artie has bought binoculars. God help the neighbours.
+-10: Room 4, second bed, by the window. The food is worse than the food at school. Home tomorrow.
+-6: Home soon.
+2: I am home. I am standing outside. Please open.
+
+# Vera Lindqvist
+room: 2601
+named: Lindqvist
+work: Surgeon
+status: At home, takes patients
+age: 58
+since: 1997
+about: Heads surgery at the hospital. Lives alone on two floors. Sees neighbors at home, but not for a fever.
+medic: 0.8 | I'm a surgeon. Don't move. | I'm a surgeon. I ran the department, as long as there was one.
+looks: bob
+heart: Took my appendix out in 1998 and never let me forget it.
+body: woman
+wears: shirt slacks sneakers
+says: Open your mouth. Teeth. Good. Now we can talk.
+-17: No, I will not look at your knee in the lift.
+-10: The hospital is closed. I am on 26. Broken bones and cuts only. If it is a fever, I am not at home.
+-8: Before anybody comes up: I look at your teeth first. All of you. No discussion.
+-6: The man who was here at noon and the man who was here at two were the same man. Only one of them had a scar.
+
+# Anton Reuss
+room: 2602
+named: Anton
+work: Works in software
+status: At home
+age: 34
+since: 2020
+about: Writes software for smart homes and lives in one. Runs every morning, on a machine.
+looks: moustache
+heart: Talks to his flat. The flat has better manners.
+body: man
+wears: black_hoodie jeans sneakers
+says: She still says good night. There is no power, and she says good night.
+-18: The house assistant now does the blinds, the coffee and my moods. Ask me about it. Or ask her.
+-11: Does anybody else's assistant say good night twice?
+-8: She has counted two people in here since Tuesday. I live alone. Support does not pick up.
+-6: Running. It is the only room where she does not talk to me.
+-6: Not running. He is.
+
+# Conrad Halloway
+room: 2603
+named: Halloway
+work: Judge
+status: At home, receives guests
+age: 67
+since: 2001
+about: Judge at the city court. Married to Beatrice. Writes a letter to the manager every month.
+looks: redbeard
+heart: Fair man. Never paid for a coffee in his life.
+wears: shirt suit slacks dress
+says: There were nine of us at the table. I'd rather not discuss it.
+-16: I have written to the city about the noise. I expect an answer on Monday.
+-9: Regarding Friday: it takes place. A society that cancels dinner is no society.
+-5: A very pleasant evening. My wife sat on both sides of me.
+
+# Beatrice Halloway
+room: 2603
+work: Hostess
+status: At home, receives guests
+age: 63
+since: 2001
+about: Gives a dinner every Friday, eight chairs. Married to Conrad. Knows everybody worth inviting.
+looks: bun
+heart: Kind, when nobody watches her.
+body: woman
+wears: shirt cardigan slacks dress
+says: You're not on the list, dear. Nobody is.
+-12: Friday, eight o'clock, eight chairs. Black tie, or whatever you have left. Cards for the lift with me.
+-7: Nine people have said yes. How clever of us to know nine people.
+-6: Tonight! Do not bring anybody.
+3: Next Friday again. There is always one more chair.
+?tomorrow: Thank you all for coming. It was full. It was so full.
+
+# Irene Calder
+room: 2606
+named: Calder
+work: Court interpreter
+status: At home, wants no name on the door
+age: 38
+since: 2025
+about: Interpreted in a trial that went wrong for the wrong people. Rents under her own name, but asked to keep it off the bell.
+looks: pixie
+heart: Nobody has ever talked to her for long. The plants are watered.
+body: woman
+wears: black_hoodie jeans sneakers
+says: You have not seen me. That is not a request.|I pay on time. That is all anybody here knows.
+-14: Whoever writes my name on my bell: I have wiped it off twice. Please stop. You spell it right, and I never told you.
+-8: Whoever stands on the fire escape at night: I had a gate put on the steps. You can stop smiling.
+
+# Elena Ruiz
+room: flat_family
+named: Ruiz
+work: School kitchen
+status: At home with the children
+age: 35
+since: 2019
+about: Cooks for two schools. Raises her children alone. The younger one is called Leo.
+medic: 0.25 | I've done this for my kids. Hold still. | A first aid course for the school kitchen. And two children who fall a lot.
+looks: brown
+heart: Two children. She sets the table for three.
+body: woman
+wears: shirt jeans sneakers
+says: Keep your voice down, please. The children are asleep.
+with_all: yes
+-16: Does anybody have a bunk bed to give away? Leo is too big for the cot.
+-10: Bed found, thank you. All three of them love it.
+-7: Whoever says I have two children: come down and count them.
+
+# Viktor Halasz
+room: flat_pianist
+named: Halasz
+work: Pianist, gives lessons
+status: At home, felt on the walls
+age: 56
+since: 2008
+about: Played in concert halls until his hands got bad. Gives lessons from four to six.
+looks: grey
+heart: Never played after ten. Somebody else did.
+body: man
+wears: cardigan slacks shirt_plain felt_shoes
+says: I put felt on the walls so nobody would hear me. It worked too well.
+with_all: yes
+-15: I play from four to six. If it disturbs you, knock.
+-10: Whoever knocks: you are very good. You are ahead of me by half a beat.
+-6: I have stopped playing. You can stop too.
+
+# Dina Farouk
+room: flat_students
+named: Farouk
+work: Student, shares with two others
+status: At home, three on the lease
+age: 21
+since: 2024
+about: Studies chemistry. Has the lease with two friends, one of them called Sam.
+looks: brown
+heart: Three of them. I only ever counted two pairs of shoes since the weekend.
+body: woman
+wears: black_hoodie jeans sneakers
+says: There were three of us on the lease.
+with_all: yes
+-18: Party on Friday. Everybody is invited, bring a chair. And wear white, it shines in our lights.
+-12: Exams are off! Party is off too. Please stop knocking, Sam.
+-8: Sam is sitting next to me. So who is at the door?
+-5: Two of the flares are gone from the roof, one is left in the red locker. Whoever has the card for that door: please, light it.
+
+# Ines Moreau
+room: flat_painter
+named: Moreau
+work: Painter
+status: At home, owes two rents
+age: 41
+since: 2014
+about: Paints portraits. Two rents behind, once paid with a picture.
+looks: bob
+heart: Paid once with a picture. I turned it to the wall.
+body: woman
+wears: work_shirt jeans boots
+says: I would paint its face, if it kept one.
+with_all: yes
+-17: I am looking for faces. An hour each, and there is tea.
+-11: Thank you to the man who sat for me all night. You did not have to.
+-7: Please do not sit for me any more. I know what you look like now.
+
+# Hanna Okafor
+room: flat_seamstress
+named: Okafor
+work: Seamstress, takes orders at home
+status: At home, orders behind
+age: 48
+since: 2010
+about: Sews and alters clothes at home. Every order has a number, and she knows them all by heart.
+looks: crop dark
+heart: Took in my trousers for nothing. Measures twice.
+body: woman
+wears: shirt_plain cardigan jeans sneakers
+says: Order forty-one was never picked up. None of them were.
+with_all: yes
+-16: Trousers by Thursday, coats by Monday. Please no more coats from the man with the long arms.
+-9: To whoever took coat 114 from the rack: he is asking for it.
+-6: It fits him.
+
+# Wendell Ashby
+room: flat_collector
+named: Ashby
+work: Collects things, sold a company
+status: At home, extra locks
+age: 64
+since: 2017
+about: Sold his company and buys masks with the money. Had three more locks put in.
+looks: old_dark brown
+heart: Dusts at three in the morning. One can hear him talk to the glass.
+body: old
+wears: shirt suit slacks felt_shoes
+says: Three more locks. They told me I was overdoing it.
+with_all: yes
+-19: I pay well for old masks. Any country.
+-12: The new one is a marvel. It breathes a little.
+-8: I am never taking it off.
+
+# Gerald Tupper
+room: flat_hoarder
+named: Tupper
+work: Drove a delivery van, retired
+status: At home, second warning about the smell
+age: 69
+since: 1994
+about: Drove a delivery van for thirty years. Kept what nobody came to the door for.
+looks: blackbeard dark
+heart: Knows where every single thing is. That is why he is frightened.
+wears: shirt slacks sneakers
+says: People laughed at what I keep. Nobody is laughing now.
+with_all: yes
+-14: I do not have a mice problem. I have a path, and I know my path.
+-9: Somebody is moving my boxes. A little every night.
+
+# Thabo Dlamini
+room: flat_gardener
+named: Dlamini
+work: Bus driver, allotment club
+status: At home, water damage below
+age: 52
+since: 2007
+about: Drives the number 12 bus. Grows tomatoes on the balcony and ferns everywhere else.
+medic: 0.35 | I took a course for this. Hold still. | The bus company made every driver learn first aid. I needed it twice.
+looks: buzz dark
+heart: Waters the plant in the hall as well. It leans to his door now.
+body: man
+wears: work_shirt slacks boots
+says: The tomatoes are doing fine. I am not so sure about us.
+with_all: yes
+-18: Tomato plants to give away, first come.
+-11: Question for people who know plants: should one turn its head?
+-7: I leave the bath full. It is quieter then.
+
+# Pavel Dolan
+room: flat_renovation
+work: Owner, building works
+status: Empty, works stopped
+age: 46
+since: 2021
+about: Bought the flat to rebuild it and sell it. Never slept in it.
+looks: moustache
+heart: The workers left their tools and their lunch.
+-20: Drilling until Friday, sorry.
+-12: Drilling has stopped. The noise you hear is not us.
+
+# Joy Moss
+room: flat_carer
+named: Moss
+work: Nursing aide, looks after her father
+status: At home with her father
+age: 44
+since: 2013
+about: Nursing aide by day. Her father lives with her and hasn't walked for four years.
+medic: 0.7 | I'm a nursing aide. Sit down. | I'm a nursing aide. And my father hasn't walked for four years. I learned most of it at home.
+looks: pixie
+heart: He has not stood up in four years.
+body: woman
+wears: scrubs scrub_trousers sneakers
+says: My father cannot walk. So I am not going anywhere.
+with_all: yes
+-13: If anybody sees my father on the stairs, please ring. I know that he cannot walk.
+-9: He is back in bed. His feet are dirty.
+
+# Owen Strand
+room: flat_holdout
+named: Strand
+work: Warehouse, night shift
+status: At home, does not answer
+age: 31
+since: 2022
+about: Loads trucks at night and sleeps by day. Got ready before anybody else did.
+looks: buzz
+heart: Carried soil up from the yard for two days and never said what for.
+body: man
+wears: black_hoodie jeans boots
+says: I got ready for this. Then I ran out of ready.
+with_all: yes
+-13: Sand, boards, water. Do it now and not later.
+-6: Do not knock. If you are a person you know why.
+2: Still here. It is still here too.
+
+# Tobias Vandermeer
+room: 2201
+work: Owns the building next door
+status: At home, wants no visitors
+age: 59
+since: 2005
+about: Owns the building next door and half of a third one. Complains about the elevator, mostly to have it to himself.
+looks: grey
+heart: Had the spark plug taken out of the generator so that nobody could ride up to him.
+body: man
+wears: shirt suit slacks dress
+says: You climbed down here? Then the staircase is still shut. Good.|I paid for four walls. I got four windows.
+-16: The elevator stopped at 22 at three in the morning. Nobody on my list got out.
+-11: To the manager: I want the reader on our staircase checked. It let somebody in with a card from 1987.
+-6: From today 22 is closed. It was never open to most of you.
+4: The rope is still hanging. Come down.
+
+# Garret Vance
+room: 2202
+work: CFO, Vanguard Security Inc
+status: At home with two daughters
+age: 54
+since: 2021
+about: Chief financial officer of Vanguard Security Inc. Bought 2202 from a singer and had the doors replaced by his own company.
+looks: silver
+heart: Has the number of a colonel in his phone, and has called it eleven times this week.
+body: man
+wears: top=charcoal_suit trousers=charcoal_trousers shoes=dress
+family: father
+says: Garret Vance. Vanguard Security. You have heard of us.|Do you have any idea who I am? Good. Then keep your voice down. No, I don't have to.
+-15: To the building manager: my intercom is broken again. I run the finances of a security company. I know what an intercom costs.
+-9: The shouting on 22 was a family discussion. It is over.
+-6: Vanguard will send a team. I have it in writing.
+
+# Alice Vance
+room: 2202
+work: High school, senior year
+status: At home
+age: 17
+since: 2021
+about: The older daughter of Garret Vance. Plays the piano, and is louder than the piano.
+looks: red_bob
+heart: Slams the door so that everybody on 22 knows when she is home.
+body: teen
+wears: top=school_blazer trousers=short_skirt shoes=school_boots
+family: up
+says: Finally! A person! Do you know how long I have been knocking?|I'm Alice. My dad is Garret Vance. That usually helps.
+-13: Whoever complained about the piano: I play better when I am angry.
+-7: No school for a week and we are locked in on 22. I am going to lose my mind.
+
+# Kathrine Vance
+room: 2202
+work: High school, junior year
+status: At home
+age: 16
+since: 2021
+about: The younger daughter of Garret Vance. Trips over things and blames the things.
+looks: black_bob
+heart: Has dropped her phone down the elevator shaft twice.
+body: teen
+wears: top=school_blazer trousers=short_skirt shoes=school_boots
+family: down
+says: Please don't be one of them. You're not one of them, right?|I'm Kathrine. With a K and no E in the middle. Everybody gets it wrong.
+-11: Sorry about the vase on the second landing. It was in a stupid place.
+-6: Does anybody have a charger? I will come and get it. Dad says no, but I will.
+
+# Marcus Stroud
+room: 2202
+work: Security, Vanguard Security Inc
+status: Outside the door of 2202
+age: 38
+since: 2025
+about: Company man. Flew in with the Vances' new doors and was told to stay until it is over.
+looks: shades
+heart: Counts the hours he will be paid for. It keeps him calm.
+body: man
+wears: top=black_suit trousers=slacks shoes=dress
+family: guard
+says: Vanguard Security. This is a private floor.|You don't knock on that door. You talk to me.
+-12: To everybody on 22: deliveries for 2202 stay with me at the elevator. I open them.
+-5: Nobody without a card comes onto floor 22 from now on. That is not up for discussion.
+
+# Dorian Pryce
+room: 2202
+work: Security, Vanguard Security Inc
+status: Outside the door of 2202
+age: 41
+since: 2025
+about: Was a transit cop before the company paid better. Has guarded the Vances since the mother of the girls died.
+looks: fade dark
+heart: Taught Alice to drive in the garage. Nobody else knows that.
+body: man
+wears: top=black_suit trousers=slacks shoes=dress
+family: guard
+says: Easy. I'm with the Vances. You walk by, I don't see you.|The girls are good kids. Loud, but good kids.
+-14: Found one brown school shoe on the stairs of floor 22. I know whose it is. I have it.
+-6: If you hear running on 22 at night, it is only the girls. Please do not call anybody.
+
+# Henrik Sorensen
+room: 2203
+work: Art dealer
+status: At home
+age: 55
+since: 2009
+about: Sells sculptures and keeps the ones he can't part with. Has them counted by the insurance twice a year.
+looks: redbeard
+heart: Counts his statues every night.
+wears: shirt cardigan slacks dress
+says: Do not touch the statues. One of them does not like it.|22. There were 22 of them. Count with me.
+-15: Somebody has moved a statue in our hall. Please put it back. Please also tell me where it came from.
+-8: To the porters: I paid for four men. Five carried.
+
+# Agnes Whitlock
+room: 2204
+work: General, retired
+status: At home
+age: 71
+since: 2012
+about: Commanded a brigade before she retired. Holds the fire drills on 22 herself.
+medic: 0.4 | I did this in the army. Sit down. | The army. I dressed wounds long before they gave me a desk.
+looks: bun
+heart: The only one on 22 who knew all the porters by name.
+body: woman
+wears: shirt cardigan slacks boots
+says: State your name. Then say it again, slower.|I have held worse positions with worse people.
+-14: Fire drill on Monday. Everybody on 22 takes the stairs. There were more of us going down than live here.
+-10: Two rules. Nobody opens at night. Nobody opens for a voice they know.
+-6: I have water for thirty days and a chair that faces the door.
+
+# Livia Castellane
+room: 2107
+work: Singer
+status: At home
+age: 47
+since: 2015
+about: Sings at the opera. Sold 2202 to the Vances and moved one floor down. Practices until ten.
+looks: bob
+heart: Sang every evening at nine. On the last evenings somebody sang the second voice.
+body: woman
+wears: tee_white jeans sneakers
+says: I have not sung a note since it started. It listens.
+with_all: yes
+-17: I am sorry about the noise. I practise until ten. After ten it is not me.
+-9: Whoever sings below my floor: you know a verse that I never wrote down.
+-7: I will stop singing. It has not.
+
+# career office
+work: Claims assistant
+status: At home
+age: 32
+since: 2019
+about: Handles claims for Norrvale Mutual. Pays on the first, never complains, waves in the hall.
+looks: glasses
+-18: Working from home this week. If you hear somebody argue about water damage, that is me.
+-10: A woman filed a claim today for a front door. Reason: it knew the right answers.
+-6: Still logged in. Nobody has told me to stop.
+
+# career unemployed
+work: Out of work
+status: At home, rent open
+age: 37
+since: 2017
+about: Lost the job at the print shop last winter. One rent behind and sorry about it.
+looks: pixie
+-15: Selling: television, sofa, one good lamp. Pick up yourself, 2 floors of stairs included.
+-11: Television is gone. The buyer stood in my hall for an hour and looked at the walls.
+-7: Whoever leaves the bags at my door: thank you. Please say something next time. Not nothing.
+
+# career police
+work: Police officer
+status: On duty or asleep
+age: 40
+since: 2015
+about: Patrol officer in this district. The neighbors sleep better for it and complain about the boots.
+medic: 0.45 | I'm a cop. I've done this before. | First aid at the academy. Then a few bad nights on patrol.
+looks: moustache
+-16: To the neighbours: the vest is drying on the balcony. It is not a scarecrow. Please stop greeting it.
+-10: Do not call because of voices on the stairs. Do not go and look either. Lock, chain, light off.
+-7: 14 units this morning. 9 now. I will stay off the air for a while.
+-5: Relief is coming. I pass that on as it was given to me.
+
+# career firefighter
+work: Firefighter, Station 6
+status: Comes and goes at night
+age: 35
+since: 2018
+about: Station 6. Checks the halls for boxes without being asked.
+medic: 0.7 | I'm with the fire department. Sit down. | The fire department taught me. We're mostly there before the ambulance.
+looks: ponytail
+-19: Pancakes at the station on Sunday, bring children. No, you may not drive.
+-13: Take the boxes out of the halls. All of them. I say it once kindly.
+-8: It backs away from fire. I have seen it. Keep a lighter by the bed, not in the bed.
+-6: Double shift. If I smell of smoke on the stairs, I am sorry. If I do not smell of smoke, do not open.
+
+# career nurse
+work: Nurse, Ward 6
+status: Nights, do not ring
+age: 34
+since: 2016
+about: Works nights on Ward 6. Please don't ring before four in the afternoon.
+medic: 0.8 | I'm a nurse. Let me see it. | I'm a nurse, nights on Ward 6. I've closed a lot of wounds.
+looks: brown
+-17: Eleven nights in a row from today. If I look dead on the stairs, just say hello.
+-12: Wash your hands. Wear the mask over the nose. The nose is the part with the holes.
+-8: Somebody I washed on Monday asked me for water on Tuesday.
+-6: I am home. Door is shut. I have no answers, but I have bandages.
+
+# career maintenance
+work: Maintenance, this building
+status: On call
+age: 49
+since: 2003
+about: Fixes what breaks in this building. Lives here for half the rent.
+-19: No, the heating is not broken. It is winter in there because you opened the window.
+-14: Found in the drain on 24: one spoon, one ring, eleven teeth. Ring can be collected.
+-9: If it knocks in the pipe, do not knock back.
+-6: I have shut the valve on 23. If the water runs there anyway, do not drink it.
+
+# career guard
+work: Night guard
+status: On duty on floor 20
+age: 53
+since: 2010
+about: Night guard of this building. When the lobby was given up, the rounds went on up on floor 20, right outside the own door. Has the second key to the gates on 23, or had it.
+medic: 0.35 | I took a course for this. Sit down. | A guard needs a first aid course to get the job. I never thought I'd use it.
+looks: watchman dark
+-18: To the gentleman who tips me with chocolate: thank you, I know it was meant for the lift company.
+-12: Gates on 23 are closed at night. There is one key at the desk. If you find the other, it is mine.
+-7: 03:10, all quiet. 03:20, all quiet. 03:30, somebody says all quiet behind me.
+-5: The lobby is gone. I walk my rounds on 20 now and look in on the police. Same hours as always.
+
+# career chef
+work: Chef, ground floor kitchen
+status: At home
+age: 45
+since: 2006
+about: Has run the kitchen on the ground floor for nineteen years. Brings up what is left over.
+-17: Table for two free on Thursday. The fish is honest. The soup less so.
+-9: The gas is off. The kitchen is closed for the first time in nineteen years.
+-7: There are guests in the dark dining room. I did not seat them.
+-5: Cook the fresh things first. Then the frozen. Then the tins. Then talk to me again.
+
+# career gamer
+work: Streams, sometimes
+status: At home, parcels on the mat
+age: 26
+since: 2021
+about: Streams games from the living room. Hasn't been seen in the hall for almost two years.
+looks: blond
+-18: Record: 611 days without shoes.
+-13: Server is empty. Four people online. Three. Good evening, mire_94.
+-8: Please stop telling my friend which floor I live on. You know who you are. I do not.
+-5: Connection is going. mire_94 says it does not need one.
+
+# career criminal
+work: Says "import"
+status: Rents by the week, pays in cash
+age: 38
+since: 2025
+about: Pays by the week, in cash. No papers were shown and no questions were asked.
+-15: If somebody is missing a clock, it was not me. If somebody is missing two, we can talk.
+-10: Whoever tries my door at night: I have tried a lot of doors. You are doing it wrong. You are not even using the handle.
+-6: Free advice from somebody who knows. Your lock is good for one minute. Your chain is good for ten seconds. Steel is good.
+
+# career hacker
+work: Something with networks
+status: At home, high power bill
+age: 29
+since: 2023
+about: Works from home, mostly at night. Uses more power than the laundry.
+looks: crop
+-16: The building's wireless password is the name of the building. I am not even angry.
+-11: 43 devices online last week. 31 today. I say good night to every one that goes.
+-8: One device has no owner. It moves along the halls at walking pace. It stops at doors.
+-5: 12 devices. It stopped at mine.
+
+# career retired
+work: Retired, first tenant of the house
+status: At home since 1974
+age: 80
+since: 1974
+about: First tenant of the building. Has lived under four managers and liked one of them.
+looks: grey
+-17: The clock in my hall is right. If yours says something else, buy a new one.
+-12: There used to be a siren for days like this. One knew at least that it was a day like this.
+-9: I have met three neighbours on the stairs today who have been buried for years. They greeted me. I did not greet back.
+-6: Tea is at four. Who comes must tell me what I served last time.
+
+# career pilot
+work: Pilot
+status: Back since the airfield closed
+age: 43
+since: 2014
+about: Flies freight and passengers. Away for weeks, then asleep for days.
+medic: 0.3 | I had to learn this for the plane. Hold still. | Every crew learns first aid. Up there you can't call an ambulance.
+looks: pixie
+-16: 62 sorties. Will somebody please feed my plant when I am away. It is the only one I have.
+-9: Seen from above it is not a line. It is a ring, and it is not getting bigger. It is getting smaller.
+-7: That is it for me. The field is gone. The machine is not mine any more, whatever flies it.
+-5: Hearing rotors? Me too. I look every time.
+
+# career soldier
+work: Army, on leave
+status: On leave, then recalled
+age: 30
+since: 2020
+about: Army. Keeps the flat for the weeks of leave. Always pays a year ahead.
+medic: 0.45 | I learned this in the army. Hold still. | The army. We practiced on each other until it worked.
+looks: buzz
+-14: Nine days off. If I snore, knock. If I shout, do not knock.
+-8: Recalled. No road back. So I am your neighbour for a while. I can carry things.
+-6: If soldiers come: hands open, mask on, no running. Say who you are before they ask.
+
+# career pest
+work: Pest control
+status: At home, van in the garage
+age: 50
+since: 2008
+about: Keeps the rats out of this building and six others. The van smells, the flat doesn't.
+looks: bob
+-18: Rats go round a trap for three days. Then they forget. That is the whole job.
+-11: On 24 something has taken the bait and put the trap back. Set.
+-7: I have closed nine holes. One of them was closed again from the inside.
+-5: No invoice this month. Keep your grilles screwed down.
+
+# career courier
+work: Courier
+status: On the road
+age: 27
+since: 2022
+about: Delivers parcels in this district. Takes the stairs, even up here.
+looks: buzz dark
+-18: 24 parcels for this building, 0 lifts. I know all of you by your breathing now.
+-10: If I ring and do not say what is in the parcel, it is not me.
+-7: Stop 41 again. Same parcel. I delivered it yesterday.
+-6: Not going out tomorrow. That is the first time I have written that.
+
+# career electrician
+work: Electrician
+status: At home
+age: 47
+since: 2011
+about: Put in most of the wiring in the halls. Has a key to every spark box.
+medic: 0.25 | I took a course for this. Hold still. | You need a first aid course to work with high voltage. I paid attention.
+looks: ponytail
+-19: Whoever dries their boots on the fuse box on 23: I have your boots.
+-12: The hall lights do not flicker because they are old. They are from last year. I put them in.
+-8: They dip when something stands under them. Always one lamp after the other.
+-5: If it gets dark: the plug has to go into the box of your own hall. The orange box. You can do it. It bites only once.

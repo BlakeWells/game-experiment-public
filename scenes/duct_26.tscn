@@ -1,0 +1,156 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/vent.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/pixel_text.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/duct_riser.gd" id="4"]
+[ext_resource type="Texture2D" path="res://art/wall_duct_26.png" id="5"]
+[ext_resource type="Texture2D" path="res://art/vent.png" id="6"]
+
+[node name="Duct26" type="Node2D"]
+visibility_layer = 15
+script = ExtResource("1")
+place_name = "Vents, north side"
+floor_number = 26
+width = 900.0
+walk_from = 40.0
+walk_to = 848.0
+window_top = 139.0
+ceiling = 228.0
+city_y = 128.0
+gloom = 0.015
+reflection = 0.35
+haze = 0.7
+lamps_work_by_day = true
+power = true
+low = true
+left_to = "res://scenes/duct_26_west.tscn"
+
+[node name="Wall" type="Sprite2D" parent="."]
+position = Vector2(0, 0)
+visibility_layer = 1
+texture = ExtResource("5")
+centered = false
+
+[node name="FromLeft" type="Marker2D" parent="."]
+position = Vector2(54, 316)
+
+[node name="SignLeft" type="Node2D" parent="."]
+position = Vector2(78, 238)
+visibility_layer = 1
+script = ExtResource("3")
+text = "- W"
+color = Color(0.62, 0.65, 0.66, 1)
+pixel_size = 1
+
+[node name="Grille_apt_2602" type="Sprite2D" parent="."]
+position = Vector2(189, 244)
+visibility_layer = 1
+texture = ExtResource("6")
+centered = false
+
+[node name="Number_apt_2602" type="Node2D" parent="."]
+position = Vector2(255, 254)
+visibility_layer = 1
+script = ExtResource("3")
+text = "2602"
+color = Color(0.788, 0.698, 0.478, 1)
+pixel_size = 1
+
+[node name="Out_apt_2602" type="Node2D" parent="."]
+position = Vector2(219, 262)
+visibility_layer = 1
+script = ExtResource("2")
+room = "apt_2602"
+kind = "blocked"
+grille = NodePath("../Grille_apt_2602")
+leads_to = "res://scenes/apt_2602.tscn"
+arrive_at = "VentHere"
+label_at = Vector2(0, -30)
+
+[node name="To_apt_2602" type="Marker2D" parent="."]
+position = Vector2(219, 316)
+
+[node name="Grille_apt_2603" type="Sprite2D" parent="."]
+position = Vector2(580, 244)
+visibility_layer = 1
+texture = ExtResource("6")
+centered = false
+
+[node name="Number_apt_2603" type="Node2D" parent="."]
+position = Vector2(646, 254)
+visibility_layer = 1
+script = ExtResource("3")
+text = "2603"
+color = Color(0.788, 0.698, 0.478, 1)
+pixel_size = 1
+
+[node name="Out_apt_2603" type="Node2D" parent="."]
+position = Vector2(610, 262)
+visibility_layer = 1
+script = ExtResource("2")
+room = "apt_2603"
+kind = "tight"
+grille = NodePath("../Grille_apt_2603")
+leads_to = "res://scenes/apt_2603.tscn"
+arrive_at = "VentHere"
+label_at = Vector2(0, -30)
+
+[node name="To_apt_2603" type="Marker2D" parent="."]
+position = Vector2(610, 316)
+
+[node name="Grille_apt_2606" type="Sprite2D" parent="."]
+position = Vector2(770, 244)
+visibility_layer = 1
+texture = ExtResource("6")
+centered = false
+
+[node name="Number_apt_2606" type="Node2D" parent="."]
+position = Vector2(836, 254)
+visibility_layer = 1
+script = ExtResource("3")
+text = "2606"
+color = Color(0.788, 0.698, 0.478, 1)
+pixel_size = 1
+
+[node name="Out_apt_2606" type="Node2D" parent="."]
+position = Vector2(800, 262)
+visibility_layer = 1
+script = ExtResource("2")
+room = "apt_2606"
+kind = "blocked"
+grille = NodePath("../Grille_apt_2606")
+leads_to = "res://scenes/apt_2606.tscn"
+arrive_at = "VentHere"
+label_at = Vector2(0, -30)
+
+[node name="To_apt_2606" type="Marker2D" parent="."]
+position = Vector2(800, 316)
+
+[node name="Grille_hall_26_north" type="Sprite2D" parent="."]
+position = Vector2(675, 244)
+visibility_layer = 1
+texture = ExtResource("6")
+centered = false
+
+[node name="Number_hall_26_north" type="Node2D" parent="."]
+position = Vector2(741, 254)
+visibility_layer = 1
+script = ExtResource("3")
+text = "H"
+color = Color(0.788, 0.698, 0.478, 1)
+pixel_size = 1
+
+[node name="Out_hall_26_north" type="Node2D" parent="."]
+position = Vector2(705, 262)
+visibility_layer = 1
+script = ExtResource("2")
+room = "hall_26_north"
+kind = "open"
+grille = NodePath("../Grille_hall_26_north")
+leads_to = "res://scenes/hall_26_north.tscn"
+arrive_at = "VentHere"
+label_at = Vector2(0, -30)
+
+[node name="To_hall_26_north" type="Marker2D" parent="."]
+position = Vector2(705, 316)

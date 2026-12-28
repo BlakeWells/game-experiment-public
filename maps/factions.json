@@ -1,0 +1,107 @@
+{
+	"factions": {
+		"military": {
+			"name": "Joint Maritime Evacuation Command",
+			"short": "Task Force Bataan",
+			"base": "USS Bataan (LHD-5), a Wasp-class amphibious assault ship anchored in New York Harbor",
+			"wants": "Fly survivors out to the ship, screen everybody for infection first, and bring the medic home alive.",
+			"lore": "When the Mimics emerged across New York City, the bridges and tunnels jammed and the Army and National Guard checkpoints fell. What is left of the Atlantic Fleet pulled offshore. USS Bataan lies in the Upper Bay as command post, helicopter base and quarantine hospital. It no longer sweeps the city. It watches the skyline for signal flares and answers with one MH-60S Knighthawk and a crew of three.",
+			"roster": [
+				{
+					"id": "pilot",
+					"name": "LT Alma Reyes",
+					"role": "Aircraft commander and overwatch",
+					"brave": 0.8,
+					"callsign": "Valkyrie-Two",
+					"how": "Pins down what shuns the light with the searchlight of the helicopter."
+				},
+				{
+					"id": "james",
+					"name": "HM1 James Rynn",
+					"role": "Ground lead, combat medic",
+					"brave": 0.5,
+					"how": "Treats survivors and screens for infection. Too valuable to lose: stays behind the pointman."
+				},
+				{
+					"id": "conner",
+					"name": "PFC Conner Wells",
+					"role": "Pointman and breacher",
+					"brave": 1.0,
+					"how": "Opens every door first and draws fire away from the medic."
+				}
+			],
+			"feels": {
+				"survivors": 0.6,
+				"police": 0.6,
+				"mimics": -1.0,
+				"bandits": 0.0
+			},
+			"knows": [
+				"light"
+			]
+		},
+		"mimics": {
+			"name": "Mimics",
+			"wants": "Eat, and get people to open their doors.",
+			"feels": {
+				"*": -1.0
+			},
+			"standing": -1.0
+		},
+		"police": {
+			"name": "New York City Police Department",
+			"short": "NYPD",
+			"base": "The security checkpoint on floor 20: an office with the storage, a barracks and two holding cells",
+			"wants": "Hold floor 20, bring everybody they find to the checkpoint, and get their radio to work, or find a signal flare, to call for reinforcements.",
+			"lore": "The checkpoint went up on day 2, when the city still thought it could close off buildings floor by floor. Its crew was pulled out to the bridges and never came back. Three officers from different units got stuck in the tower and moved in: two young Troopers from Emergency Service, only months on the job, and one from patrol. The one from patrol, Lt. Kowalski, has the highest rank and runs it. Their two-way radio still receives, but it cannot send: the RF power module burnt out. The building has a spare, on floor 23. They heard that helicopters answer a flare, and they do not have one.",
+			"roster": [
+				{
+					"id": "nypd_delgado", "name": "Trooper Frank Delgado", "role": "Emergency Service Unit, young and new, goes first on patrol", "brave": 0.8,
+					"how": "A few months on the job. Goes first and does the talking, more when nervous. Has never left anybody behind who asked for help.",
+					"is": {"does": "patrols", "band": "nypd_patrol", "wears": {"top": "swat"}, "gun": "shotgun", "rounds": 8, "vest": true, "aim": 0.6, "brave": 0.8, "careful": 0.35, "curious": 0.8, "loud": 0.6, "temper": 0.2, "eats": 0.3, "intelligence": 3, "work": "Emergency Service trooper", "sleeps": [23.0, 5.0], "pack": ["nypd_keycard", "water", "mre", "scrap_metal", "spark_plug"]}
+				},
+				{
+					"id": "nypd_boyd", "name": "Trooper Marcus Boyd", "role": "Emergency Service Unit, young and new, opens doors", "brave": 0.75,
+					"how": "A few months on the job. Opens what is locked. Says little, so that nothing wrong comes out, and covers the back.",
+					"is": {"does": "patrols", "band": "nypd_patrol", "wears": {"top": "swat"}, "gun": "shotgun", "rounds": 8, "vest": true, "aim": 0.6, "brave": 0.75, "careful": 0.4, "curious": 0.6, "loud": 0.4, "temper": 0.3, "eats": 0.3, "intelligence": 2, "work": "Emergency Service trooper", "sleeps": [23.0, 5.0], "pack": ["nypd_keycard", "water", "mre", "toolbox", "work_light:1.00", "batteries"]}
+				},
+				{
+					"id": "nypd_kowalski", "name": "Lt. Nina Kowalski", "role": "Runs the base on floor 20", "brave": 0.6,
+					"how": "Decides what goes out of the storage and who does what. Keeps the lights on and the vents shut, and looks after everybody who was brought in. Closes their wounds too, as long as there is first aid.",
+					"is": {"does": "guards", "band": "nypd_post", "head": true, "medic": true, "woman": true, "wears": {"top": "police_shirt", "jacket": "police_vest", "trousers": "police_trousers", "shoes": "police_boots", "hands": "police_gloves", "looks": "lieutenant"}, "gun": "p12", "rounds": 12, "vest": true, "aim": 0.5, "brave": 0.6, "careful": 0.4, "curious": 0.5, "loud": 0.5, "temper": 0.15, "eats": 0.3, "intelligence": 3, "work": "Police lieutenant", "sleeps": [9.0, 15.0], "pack": ["nypd_keycard", "water", "noodles", "roof_card", "toolbox", "work_light:1.00", "batteries"]}
+				}
+			],
+			"feels": {
+				"survivors": 0.3,
+				"military": 0.6,
+				"mimics": -1.0,
+				"bandits": -0.3
+			},
+			"knows": [
+				"guns"
+			]
+		},
+		"survivors": {
+			"name": "Survivors",
+			"wants": "Live another day.",
+			"feels": {
+				"military": 0.6,
+				"police": 0.5,
+				"mimics": -1.0,
+				"bandits": -0.3
+			}
+		},
+		"bandits": {
+			"name": "Robbers",
+			"wants": "Live well off what other people carry, and never sit in a cell again.",
+			"lore": "Two people who lived like that before all of this, on floor 21, right above the police: a man with a pistol and thirty rounds, who rents by the week and pays in cash, and the hacker, who has known for days what is behind every door. They do not work together, and they leave each other alone.",
+			"feels": {
+				"survivors": -0.3,
+				"military": -0.3,
+				"police": -0.3,
+				"mimics": -1.0
+			}
+		}
+	},
+	"people": []
+}

@@ -1,0 +1,2083 @@
+[
+	{
+		"version": "28 Dec, 11:23",
+		"title": "Daughters extra",
+		"notes": [
+			"Alice and Kathrine Vance no longer count towards the limit of converts. There can be six others besides them."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 10:23",
+		"title": "Cocoons",
+		"notes": [
+			"Parasites: whoever has one on the head lies there for an hour, then hangs in a cocoon for 6 to 12 hours and comes out as a strong convert.",
+			"Press E and Q in turns to tear one off your own head. Pulling at somebody else's only makes them bleed, a knife kills both.",
+			"Cocoons can be shot: five pistol shots or one shell blow them up. A convert guards them, and the Mimic comes when one is hurt."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 09:22",
+		"title": "Orders for all",
+		"notes": [
+			"ORDERS has a tab ALL. Press X and it lights up, and your order goes to everyone in your squad.",
+			"With ALL on, work for one person (breach, knock, board up, loot) is done by one of them while the others guard them, then all follow you again. Whole floors are shared out between them."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 09:14",
+		"title": "Spider legs",
+		"notes": [
+			"Once Alice or Kathrine Vance opens up as a convert, six long black legs come out of her back. Four carry her, two hang over her shoulders like blades.",
+			"They fold in doorways, lean with the stairs, and are drawn in inside closets.",
+			"The picture and the light tear around them like around other converts.",
+			"Turned daughters no longer die from 5 shots; the least is 6.",
+			"The notepad is gone. Followers' name and health show at the bottom left only when something changes, then fade."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 08:59",
+		"title": "Search the room",
+		"notes": [
+			"ORDERS at a door: \"Search the room for hostiles\". One of your people shoots the lock open, the others wait beside the door, then they go through every corner and closet and tell you what they found.",
+			"With two or more people, ORDERS asks \"Who goes in?\": all of them, two, or one by name. It asks this for supplies too.",
+			"Fixed: with one of your people standing in front of a door, ORDERS now opens for the door instead of for them."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 08:39",
+		"title": "Detective's look",
+		"notes": [
+			"The detective has a new face and wears a police vest over rolled-up sleeves.",
+			"Lt. Kowalski has a new uniform in the style of the SWAT officers."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 08:15",
+		"title": "Followers' health",
+		"notes": [
+			"People who follow me are on a notepad at the bottom left, with name and health.",
+			"It only lists who is within sight, and crosses out whoever dies there."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 08:08",
+		"title": "Silent parasites",
+		"notes": [
+			"The small parasite and its cocoons are silent for now, until their own sounds are added. You still see on screen what there is to hear, and people in the building still hear them."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 07:55",
+		"title": "Two sounds out",
+		"notes": [
+			"Blood dripping through ceilings no longer makes a sound.",
+			"The small parasite's legs no longer make a skittering sound. It still clicks and gives off static."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 07:43",
+		"title": "Shotgun breaching",
+		"notes": [
+			"Any apartment door can be shot open with a shotgun. Hold it and press R at a locked door, or right-click the door. It is very loud, and the lock is gone for good.",
+			"Followers and officers with a shotgun can breach a door for you: ask them in the talk box or with ORDERS.",
+			"The police knock first and breach when nobody answers. They stop once they have learned that noise brings the Mimic.",
+			"People who guard or patrol keep their small habits: they cross their arms, mumble, chat and eat.",
+			"Two people guarding one spot no longer stand in each other, and two on one patrol start at different ends."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 02:19",
+		"title": "Ransom fixed",
+		"notes": [
+			"The robbers keep up with a Vance daughter who runs, and the ransom reaches the stairs even when a guard is interrupted."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 01:58",
+		"title": "Grid inventory",
+		"notes": [
+			"Everything takes its own room now: drag things onto the grid, R turns them.",
+			"Vests, jackets and trousers have pouches, as quick as pockets. Backpacks hold more but take time to dig in.",
+			"Long guns hang from a sling.",
+			"Stronger people get more into a bag."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 01:50",
+		"title": "More FPS",
+		"notes": [
+			"The game runs faster with a full building: people nobody can see now think ten times a second instead of on every frame. They still do all the same things.",
+			"The live update no longer makes the game stop for a moment while it checks its files.",
+			"\"Show what it hears\" has its own box below the minimap, with wrapped lines and plain place names.",
+			"Garret Vance sends one or both guards after his daughters. Otherwise one stands at the door of 2202 and one stays beside a family member.",
+			"Neighbors tell you where they saw a daughter go, once Garret has told you about her.",
+			"People no longer stand on top of each other."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 01:33",
+		"title": "Tentacle and HQ",
+		"notes": [
+			"The Mimic can learn to throw a long tentacle. Crouch and it goes over your head, else it catches you and throws you back. Then it screams, charges and attacks: run while it screams.",
+			"Floor 20 has one elevator. The mail room is where 2007 was, and the cells are in the old mail room with a door to the police base.",
+			"Storage and armory share one room. The base has a corpse room and windows, and the gamer always lives on floor 20.",
+			"Officers get a dog tag in their base themselves. The Lieutenant brings meals and bandages to the cells. The night guard can sleep in the crew room.",
+			"The criminal and the hacker share a flat on 21 and rob people together. Both have silenced pistols and a bandage.",
+			"They shoot police on sight, and everybody once they know that faces lie. They hold a Vance daughter for ransom: pay, talk, or wait for her father.",
+			"The Vances keep their lights on and don't hide. Sheltered daughters stay inside, and people tell where they went."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 01:20",
+		"title": "Orders and groups",
+		"notes": [
+			"ORDERS: hold the middle mouse button over a person, a door, a cabinet, a body or the floor, pick with the wheel and let go. It works without a gun.",
+			"New orders: scout a floor, clear its bodies, search a cabinet, take it to the base or my flat, knock and tell me who is there, guard this spot, follow me. Q only yells again.",
+			"Residents form their own groups with a name and one goal: food, a safe home, power, or a way out.",
+			"Spectating lists people by group. Page Group (key 9) shows the goal, why they chose it and how far they are.",
+			"Residents who know the NYPD base leave its food alone. Robbers and the starving may risk it, and officers shoot thieves.",
+			"Residents without a gun take pistols from bodies and drawers, and know every drawer in their first flat."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 01:11",
+		"title": "Detective start",
+		"notes": [
+			"The detective comes first in a new game. The officers line up, and the Lieutenant asks what to do. Ask people for their ID, and press T in a talk for a tablet with every resident. L hides the talk.",
+			"The Mimic comes to look at your noises and leaves again. Shots within three floors bring it at once.",
+			"Radios give you away: switch yours off when you hide. The voice with letters reaches further.",
+			"P12: a silencer, bullet holes, more recoil, and shots through wooden doors.",
+			"The shotgun staggers converts more, and the last shell throws them back in a burst of blood.",
+			"Everybody sets off cans, bottles and glass, and leaves rubbish after eating and drinking.",
+			"Residents and officers tidy up and mop up blood. The Lieutenant gives cleaning duty.",
+			"Flies and cockroaches make no sound any more."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 00:52",
+		"title": "Tougher converts",
+		"notes": [
+			"Converts now take 6 to 14 shots or 3 to 8 shotgun shells, more after each kill. Headshots count three times.",
+			"Converts resting in the lair after a kill keep their horror form.",
+			"Converts use vents only to get somewhere and no longer stroll about in them.",
+			"People learn about light step by step, by seeing it several times, and leave notes about what they found out. You can read those.",
+			"The police only collect UV lights once they know what they are good for."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 00:44",
+		"title": "Parasites early",
+		"notes": [
+			"The first parasite is there from the first minute of day 1. It starts in the home of the Mimic.",
+			"Parasites can be watched in the spectating screen, with what they do, whom they know of, whom they infected and where their webs are."
+		],
+		"rough": true
+	},
+	{
+		"version": "28 Dec, 00:38",
+		"title": "Window light",
+		"notes": [
+			"Sunlight on the floor now has the shape of the window it comes through, in every room.",
+			"The minimap shows where the fire escape is."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 23:59",
+		"title": "The Vance family",
+		"notes": [
+			"Garret Vance, CFO of Vanguard Security, lives in 2202 with his daughters Alice and Kathrine and two armed guards. He looks for them, repairs the intercom and calls the police or the military.",
+			"Both daughters run off early, are loud and clumsy, and ask for shelter door to door. Alice runs up, Kathrine down to the police.",
+			"The Mimic hunts them. They come back as converts with movements and words of their own.",
+			"Bring a daughter home: civilians get a pistol, 40 rounds and two magazines. For the detective, the family moves into the HQ.",
+			"Soldiers and police look for the family, answer his calls, and bring them to the helicopter or the police base.",
+			"Soldiers no longer leave the last person of a long line behind in a dark hall."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 23:53",
+		"title": "Watching the Mimic",
+		"notes": [
+			"Watching the Mimic no longer slows the game down when many bodies lie in the building.",
+			"F3 now has a second step that shows how long the game, the drawing and the graphics card take for each picture. Pressing it once more turns the counter off.",
+			"The Mimic's health in the panel no longer says things like \"23 more of 22\"."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 23:13",
+		"title": "HQ and screams",
+		"notes": [
+			"The police HQ has room for 10 people. The officers take in five by themselves, you can bring in more as a detective.",
+			"Whoever lives there sleeps in the bunks, two to each, eats in the kitchen, sits on the benches, showers and uses the toilets.",
+			"Converts have a scream of their own. The Father has a new, much louder one when it is angry or hurt.",
+			"From two to five floors away you hear a distant scream, and can't tell whether it was the Father or a convert.",
+			"Every game now has two robbers, the criminal and the hacker. Both live on floor 21, right above the police.",
+			"People who are starving can still rob, but they stay residents. Officers now stop robbers like anybody else."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 22:58",
+		"title": "Yells and arrests",
+		"notes": [
+			"Hold Q while aiming at somebody for a list of what to yell. A short press of Q works as before. Everybody can yell GO AWAY and ON THE GROUND.",
+			"As the detective you can have a trooper handcuff somebody who has surrendered, search them, take the handcuffs off, or take them to a cell.",
+			"After a search the trooper says what they carried and reads their ID. After the cell the trooper asks over the radio whether to come back. Hold Q to answer.",
+			"As the detective you can tell people to rest at the police headquarters, with the list or in a talk."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 22:51",
+		"title": "Magazines",
+		"notes": [
+			"Magazines keep their own rounds. Press loose bullets in by hand, one at a time.",
+			"One round stays in the barrel, so a full P12 can hold 13.",
+			"A question goes away once that person has answered it. It comes back only when they know more about it. Questions whose answer changes, like what they are doing, stay."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 22:47",
+		"title": "Floor things stay",
+		"notes": [
+			"Things on the floor stay where they lie. They no longer follow you in the inventory.",
+			"Things you walk up to show up in the open inventory."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 22:40",
+		"title": "The detective",
+		"notes": [
+			"As the police you are now an experienced detective, and everybody calls you that.",
+			"Delgado and Boyd are young troopers who look to you for what to do.",
+			"The Lieutenant stands above you: no orders to her, she won't walk behind you, and you ask her instead of telling her."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 22:36",
+		"title": "Flying out",
+		"notes": [
+			"Once the police have reached the soldiers by radio, they keep patrolling and checking the doors of floor 20.",
+			"When the soldiers arrive, all officers gather, go up with them, take the blood test and wait at the helicopter for their flight.",
+			"Residents at the police base, the night guard and people in the cells are taken along and tested too.",
+			"Fixed: a soldier who was called away while searching a flat could get stuck inside it."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 22:26",
+		"title": "Sit and lean",
+		"notes": [
+			"Residents sit in new ways: on the edge of a bed, on steel chairs, and on the floor with their back to a wall. No more sitting on wooden chairs, armchairs or sofas.",
+			"Residents lean against walls and tall furniture.",
+			"People at rest breathe and move more, so they look less stiff.",
+			"The old man no longer has holes in his head when he falls, gives up or is grabbed.",
+			"The heavy man is rebuilt on the same body as everybody else, with a red or black beard, so the animations fit him."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 22:11",
+		"title": "Door to door",
+		"notes": [
+			"Before the police go for the part for their radio they check every door on floor 20, then every door on floor 21.",
+			"They knock, look into rooms that are open or that they have a key for, and leave flats alone where people live.",
+			"The console shows how far they are, for example: Checking floor 21, 5 of 7 doors.",
+			"No toolbox helps police or residents with the steel door on floor 23 any more. Yours still opens it."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 22:07",
+		"title": "Parasites hold on",
+		"notes": [
+			"When a parasite gets onto somebody's face, they fight it for 15 seconds, then fall down with it on their head for an hour.",
+			"A knife through it kills both, any other hurt makes it crush the head. A mask stops it but breaks.",
+			"Cocoons are big and closed now, with nobody to be seen inside.",
+			"Trousers no longer stick out behind the back when somebody runs with a gun."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 21:52",
+		"title": "FPS and vents",
+		"notes": [
+			"You can climb into vents again. A mistake from the last days had switched all of them off.",
+			"Fixed the big FPS drop around converts and when the Mimic is after somebody it can't reach.",
+			"A plea or an offer gets a clear yes and a clear no. You can come back to what somebody said aloud, and ask how they know.",
+			"Whoever starts talking to you gives up after a minute if you do nothing.",
+			"An armor vest saves you from one grab. Its plates break, and you have three seconds to run.",
+			"Some residents know how to treat wounds. Blood of the dead drips through the ceiling below. Hits by bullets and knives are heard.",
+			"The steel door on 23 takes two officers 20 hours, but a vent leads from the south hall into the main maintenance room.",
+			"Lt. Kowalski follows up on supplies. The night guard has his own face and uniform."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 21:25",
+		"title": "Dragging bodies",
+		"notes": [
+			"Converts bend down, take a body by the ankles or wrists and drag it away with heavy steps, turned soldiers too. When they go for somebody they drop it.",
+			"When the Mimic or a convert grabs you, your light no longer hangs in the air. A shoulder light stays on your body, a flashlight or a gun with a light falls and shines along the floor.",
+			"The same goes for everybody else, and their light burns on beside the body until somebody takes it."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 21:22",
+		"title": "Police words",
+		"notes": [
+			"The police officer has their own words in every talk: with residents, officers, soldiers, at doors, by intercom and radio.",
+			"People see a police officer in front of them. Nobody asks an officer which floor they are from."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 21:18",
+		"title": "Surrender talk",
+		"notes": [
+			"Talk to somebody who has surrendered to you and you get orders and questions of their own: get back up, stay down, show your hands, throw your weapons away, search their pockets, go home, you can go.",
+			"Ask who they are, where they live, what they were doing and whether they are armed. They do what you say.",
+			"Beside somebody on the ground or with their hands up, E talks and R searches, from their head to their feet, before doors and switches."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 21:14",
+		"title": "Leaping parasites",
+		"notes": [
+			"Small skull-faced parasites slip through vents and under doors, leap at faces, and turn their victims into converts after 12 hours. Two shots kill one, but two more come back for it, up to four.",
+			"Once there are as many converts as there can be, parasites wrap people in cocoons on the ceiling. You can cut people out.",
+			"Dark, torn webs in the halls slow you down. You can tear them down.",
+			"The night guard lives on floor 20, has a pistol and works with the police. Playing the officer, you can give him orders.",
+			"Soldiers, police and residents set up work lights where they work in the dark. The Mimic learns to smash lights that keep hurting it.",
+			"New: a tripwire with cans, made from two cans and a short rope. Residents hang them behind their doors."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 21:10",
+		"title": "Converts talk",
+		"notes": [
+			"Converts and turned soldiers no longer repeat themselves or speak in broken sentences. They sound like a scared or strangely calm person, so listen for the one thing that is off."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 21:07",
+		"title": "Aiming camera",
+		"notes": [
+			"Aiming a gun with the right mouse button moves the camera towards where you aim, as looking closely does.",
+			"While somebody repairs the police radio, the line at the top says that they use the part from floor 23. The page Now and the Log say who brought it, and when."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 21:01",
+		"title": "True causes",
+		"notes": [
+			"People say who really killed somebody and why. Nobody blames the Mimic for what a person did. That goes for talks, radio, the intercom and the message board.",
+			"Whoever only finds a body can only guess from its wounds. You can ask people what happened to somebody who died on their floor.",
+			"Cops no longer shoot people for a knife in the pocket, they take it away. With a knife in the hand they are told to drop it first.",
+			"Everybody falls as a ragdoll now, the way they were hit, on stairs and beds too.",
+			"A gun flies out of the hands of whoever dies and stays on the floor until somebody takes it.",
+			"The police officer starts with a slim black police backpack for eight things. The military duffel bag hangs on the back now."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:54",
+		"title": "Order screen",
+		"notes": [
+			"Orders have their own screen (V, or \"I have a job for you.\" when you talk to somebody). Choose what, where on a map of the building, for how many hours, and where they go afterwards.",
+			"New orders: search a whole floor or one room, guard a place, patrol a floor, fix the generator on a floor.",
+			"The screen shows who you sent where, how long they still have, and who is late.",
+			"People turn round early when they are hurt or find no way through. Friends may refuse what is too far or too long for them."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:49",
+		"title": "Looks and blood",
+		"notes": [
+			"Twelve new looks for the people in the building: hair, beards, glasses, ages and skin tones.",
+			"Three residents wear trousers again.",
+			"Blood now lands on furniture, doors and everything else it hits. It runs down hard surfaces and soaks into cloth.",
+			"Bloody things can be wiped with a cloth, water or cleaner. Cloth keeps a faded stain.",
+			"You can hear cockroaches scurry and flies buzz."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:44",
+		"title": "Healing Mimic",
+		"notes": [
+			"The Mimic heals 5 hp a minute in its nest, and 10 when it is fed or eats there. Outside the nest it hardly heals.",
+			"Wounds make it hungrier, so after a beating it has to find food.",
+			"Its health bar reaches zero when it has had enough and runs home, and its page shows how fast it heals.",
+			"The criminal starts in a different place in every game again, also while everybody is alive."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:35",
+		"title": "Showers, goodbyes",
+		"notes": [
+			"The police washroom upstairs has three showers and two toilets. Officers take showers too.",
+			"People have something to say when you take a shower beside them. It's only a joke and costs nothing.",
+			"Esc says goodbye in every talk, and the talk box shows it. When somebody holds you up or checks your ID, Esc says nothing instead.",
+			"Nina no longer lists the same question twice."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:31",
+		"title": "Heavy glitch",
+		"notes": [
+			"Converts tear the picture around them, worst at the face, and the torn look stays on their bodies.",
+			"Lamps, flashlights and screens near a living convert falter, and recover once it is dead.",
+			"A dead convert sinks in after 12 hours and is a puddle after 24. What it carried lies in the puddle.",
+			"When the Mimic is beaten back or scared off, every convert with nothing to do comes to that floor for about an hour and a half. Leave the place after you win."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:28",
+		"title": "Everybody alive",
+		"notes": [
+			"Stress test, only in new games: all 33 residents are alive when a game begins, not 11, and nobody lies dead anywhere.",
+			"The game works much less for people and lights it does not show, so the full building costs little more than before.",
+			"Glowing neon signs, LED strips and warning lamps all over the building. Many can be switched. An alarm on 26 turns the room red.",
+			"Cockroaches come out in the dark and scatter from light. Point at a spiderweb to tear it down.",
+			"The police captain starts with a loaded pistol and a flashbang on the belt: keys 5 and 6.",
+			"Police work is shorter: steel door 30 minutes for two, radio 5 hours, furniture above floor 20 10 hours.",
+			"The furniture between floor 23 and 22 takes 8 hours for everybody."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:22",
+		"title": "Battery lights",
+		"notes": [
+			"Battery lights you can set up: puck lights, LED strips in three colors, a camping lantern and a work light on a tripod. Neighbors use them too.",
+			"A warning lamp wails when something comes past, and everything hears it."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:18",
+		"title": "Modern furniture",
+		"notes": [
+			"New modern furniture and decorations in 36 apartments: corner sofas, round chairs, shelves, rugs, posters, plants that sway, arc lamps and a neon sign you can switch on and off.",
+			"Old damage shows in some flats: cracks, water stains, pale spots where a picture hung.",
+			"The criminal walks the halls much more, so you are more likely to run into him."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:15",
+		"title": "Modern furniture",
+		"notes": [
+			"New modern furniture and decorations in 36 apartments: corner sofas, round chairs, shelves, rugs, posters, plants that sway, arc lamps and a neon sign you can switch on and off.",
+			"Old damage shows in some flats: cracks, water stains, pale spots where a picture hung."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:12",
+		"title": "Waiting together",
+		"notes": [
+			"People who wait with the soldiers sit on crates and cots, hug their knees, lean on a pack, drink from a mug or warm their hands at the fire on the roof.",
+			"The soldiers put crates, cots and packs in their camp and at the fire.",
+			"At night, whoever has a cot sleeps on it under a blanket. The others doze where they sit."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 20:08",
+		"title": "Ragdolls and rage",
+		"notes": [
+			"Converts fall as ragdolls and charge with loose heads and arms. Close shotgun blasts throw them back.",
+			"The Mimic can't be killed, only scared off for a minute or two. Kill a convert and it comes for everybody near. From day 4 it can climb out of the broken elevator on 20.",
+			"A criminal with a pistol is somewhere in the building. He holds people up, you too: give in, pay, talk or refuse.",
+			"Put a corpse in a trash bag or bed sheet and drag it away: no more gas. Others do it too, and the Mimic tears bags open.",
+			"Residents who lose their mind bang against the wall. Talk to them and they stop.",
+			"Everybody who passed the blood test leaves with the soldiers.",
+			"Long jobs show how far they are in percent. Two officers open the steel door on 23 in 10 hours.",
+			"The shotgun has more detail."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 19:43",
+		"title": "Gruesome kills",
+		"notes": [
+			"Converts kill in four gruesome new ways, with blood that stays. Hit one in time and its victim lives.",
+			"Up to 6 converts, each takes 10 to 20 shots or 5 shells or more. After a kill one hides in the lair until morning.",
+			"The Mimic can send a convert just to scare you. If you hurt it, it fights for real.",
+			"You can find a loaded pistol early on: look around next door. More rounds lie on floors 25 to 23.",
+			"Rescued people no longer sit or stand on top of each other. Three at a time wait for the blood test.",
+			"Called by the police, Hayes and Cole run straight down to floor 20. Rynn and Wells search for survivors.",
+			"The talk box keeps the line before and what you just asked.",
+			"The shotgun has its old look back, with a black outline. Hall lamps light up a little more."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 19:26",
+		"title": "Unstuck soldiers",
+		"notes": [
+			"Soldiers no longer get stuck between climbing the rope and walking around the camp.",
+			"The elevator on floor 20 now looks broken: bent doors with police tape and a sign, torn cables in the dark shaft, a cracked display and a few sparks.",
+			"In the elevator, the button for 20 is taped over. The minimap and the map on the phone mark the elevator of floor 20 in red."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 19:22",
+		"title": "New shotgun",
+		"notes": [
+			"The shotgun looks new: slimmer, with a shoulder stock, and with the same dark outline and shading as the people who hold it."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 19:18",
+		"title": "Normal soldiers",
+		"notes": [
+			"Soldiers no longer move in fast motion when their team follows a track."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 19:15",
+		"title": "Names",
+		"notes": [
+			"You only know somebody's name after you asked for it, or read it on their ID. Until then you see what they look like, such as \"Officer\" or \"Woman in a green hoodie\".",
+			"\"What's your name?\" is always one of the choices. People who can't stand you keep it to themselves."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 19:12",
+		"title": "At the radio desk",
+		"notes": [
+			"Officers who repair the two-way radio sit down at its desk and solder, turn screws and listen, instead of squatting in front of it. You sit there too when you work on it.",
+			"Ask whoever is repairing it \"How is the radio coming along?\". They tell you how far they are and how many hours are left.",
+			"Offer to take over for a while: they stand aside and you work a two hour shift.",
+			"Officers no longer squat when they hang up a note."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 19:03",
+		"title": "Look, don't wipe",
+		"notes": [
+			"The Mimic no longer gets stuck turning back and forth at locked doors or between a body and a trail.",
+			"It attacks anyone it bumps into, even if they crouch or stand still. People who sneak now leave faint tracks.",
+			"Shoot the lock of a security gate to break it open: aim at it, or pick \"Shoot the lock\". A broken gate stays open, for the Mimic too.",
+			"Looking closely at blood, tracks and other marks no longer wipes them away. A button at the lower left switches cleaning on.",
+			"Flattened litter counts as evidence: E looks at it, R clears it away.",
+			"What converts and turned soldiers say is easier to follow. Each story still has one mistake in it."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 18:54",
+		"title": "No friendly fire",
+		"notes": [
+			"Cops and soldiers cannot hit each other, and as a cop you cannot hit them. They shoot past friends instead of waiting.",
+			"Aim past somebody at the Mimic and only the Mimic is hit. Four faint corners show who your shot will hit.",
+			"Dead cops wear a dog tag now, no shield. A cop or soldier who was close takes it himself once it is safe. If he had to run, he asks you to bring it.",
+			"Everybody else only tells you who died, and nobody tells you about the same death twice.",
+			"Lt. Kowalski is a medic now. Wounded people on floor 20 get treated, up to 70 health, and you can ask for it too.",
+			"That uses up first aid from the police storage. When it runs out, Kowalski asks you to bring more."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 18:43",
+		"title": "Quieter knocks",
+		"notes": [
+			"You only hear a knock when it is at the door of the apartment you are in. In a hall you hear knocks in that same hall. Knocks anywhere else are silent, on screen too."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 18:32",
+		"title": "Captain's lights",
+		"notes": [
+			"As police captain you can tell an officer to put a UV light exactly where you stand: talk to them about the UV lights, or press V. If all three are in use, you pick which one moves."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 18:24",
+		"title": "Yelled orders",
+		"notes": [
+			"Hold right mouse on somebody and press Q: you yell at them to stop. With a gun in your hands you yell at them to get down.",
+			"Yell at whoever is on the ground and they run back to their apartment.",
+			"All of it is loud, and the Mimic hears it.",
+			"When the Mimic is near you, or near whoever is talking, radio calls break up. Words get lost, yours too. Just say it again.",
+			"The voice that spells the alphabet is broken and distorted now. It only comes once in a while when the Mimic is close.",
+			"The Mimic and converts ignore the sound of radios. They still hear your own voice."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 18:16",
+		"title": "Police captain",
+		"notes": [
+			"The police officer now begins in the NYPD base on floor 20, as captain of the officers there. Their flat is still on floor 25.",
+			"Sgt. Delgado, Officer Boyd and Lt. Kowalski know their captain, with or without the badge. They never stop, search or lock up their captain.",
+			"As captain you can give the officers orders right away: press V near them, or talk to them."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 18:14",
+		"title": "Knocking works",
+		"notes": [
+			"Fixed: people who are at home and awake answer again when you knock on their door. Before, their answer was lost and nothing happened."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 18:09",
+		"title": "TVs and radios",
+		"notes": [
+			"A TV that is on makes white noise.",
+			"Radios only crackle when somebody talks on them or you use them.",
+			"With a radio that is on, strange things come through now and then when the Mimic is near. An intercom does it too when the Mimic is one door away.",
+			"Without a radio you only hear its footsteps, until it is in the same place as you.",
+			"Radios in rooms no longer turn themselves on. One that is on still warns you."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 18:06",
+		"title": "Faster Mimic",
+		"notes": [
+			"The Mimic drags bodies about twice as fast, light hardly slows it while it drags, and it moves 10 percent faster in the dark."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 17:55",
+		"title": "No more sniffing",
+		"notes": [
+			"The Mimic no longer sniffs at one spot for minutes when somebody walks to and fro nearby."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 17:40",
+		"title": "Cops ask first",
+		"notes": [
+			"Q yells now, and Y holds your breath. The two keys have swapped.",
+			"You only get down on the ground or go into a police cell if you agree. Saying no costs you their goodwill, and they may try again.",
+			"Showing your badge to one cop settles it. The others hear about it, and nobody detains you for it any more.",
+			"Cops no longer walk past people on floor 20. They stop and search them and bring them to the base.",
+			"Cops and soldiers no longer greet you with how much ammunition they have. You can ask them.",
+			"Flashbangs have a new picture and their own bang with ringing ears. Up to five floors away you hear a distant one.",
+			"New sounds for ordinary doors, and for the Mimic's blows against wooden ones."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 17:25",
+		"title": "Unstuck Mimic 2",
+		"notes": [
+			"The Mimic no longer climbs in and out of the same vent.",
+			"When it is stuck in one spot, it drops what it was after and moves on."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 17:16",
+		"title": "SWAT gear",
+		"notes": [
+			"Known problem: the Mimic can still get stuck while it hunts. A fix is being made.",
+			"SWAT officers now look like the soldiers: vest in front, less backpack, more detail on arms and legs.",
+			"They carry shotguns level at the waist, so their light shines down the hall.",
+			"Soldiers only come up for Reyes when they hear her call, or notice her silence, within two floors."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 16:55",
+		"title": "Radio screen",
+		"notes": [
+			"Known problem: the Mimic can still get stuck while it hunts. A fix is being made.",
+			"A screen for your radio (O): tune it, scan, read what was said and talk to everybody who hears it. A button beside the minimap shows while it is on.",
+			"No radio talk without a radio that is on.",
+			"Radios reach two floors. Further away you hear less and less, and nobody hears you.",
+			"The pocket radio can listen in on police and military."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 16:52",
+		"title": "Looting, repairs",
+		"notes": [
+			"Known problem: the Mimic can still get stuck while it hunts. A fix is being made.",
+			"Bodies can be looted: E or a click on a body searches the pockets, R looks at it. Nothing the dead had is lost.",
+			"Only one person repairs a generator or the two-way radio. Whoever came along keeps watch.",
+			"People who walk together no longer walk inside each other.",
+			"Camera screens have a floor map. Click a camera to switch to it.",
+			"Asking a cop about the radio no longer brings back old answers from being stopped.",
+			"While you spectate, people who were shot can be seen on the floor.",
+			"SWAT walk naturally again and carry shotguns upright. The old man keeps his whole head while running with a light."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 16:17",
+		"title": "Police base, dark",
+		"notes": [
+			"The police base has ten rooms on two floors. The police put up cameras and motion trackers and ask for help.",
+			"The police lock newcomers in a cell for a few hours once they know that a face can open.",
+			"Soldiers only come when called: a flare on the roof or a balcony, or the police radio. Two flares are hidden in the building.",
+			"Blood tests take 1 hour. The helicopter has 8 seats and leaves when full. A clean test and a seat end the game.",
+			"Every hall switch starts broken. Fix it with two electrical scrap or a toolbox. Spark plugs are only for generators.",
+			"Toolboxes and field kits have 3 uses. They fix switches and open locked doors, gates and shutters.",
+			"More than an hour in the dark costs sanity, for everybody. Candles lie in half the apartments and burn for 24 hours.",
+			"Residents can lose their mind: some scream, some attack. Talking to them, light and company can help."
+		],
+		"rough": true
+	},
+	{
+		"version": "27 Dec, 15:56",
+		"title": "Trails, SWAT, converts",
+		"notes": [
+			"The game always opens in the main menu. Continue loads your last game.",
+			"The Mimic follows people's trails, works out where they sleep and searches big flats to the end, 2204 too.",
+			"With converts alive the Mimic holds back and sends them after people. With no converts and no bodies it never rests.",
+			"Converts start talks, follow you and tell stories with one small mistake. Point it out and they let you go.",
+			"Every kill leaves blood on a convert and makes it more suspicious. You can ask anybody whose blood it is.",
+			"Soldiers know converts at once, cops have to learn it. Turned soldiers take 10 to 20 shots or 5 to 8 shells.",
+			"SWAT wear the soldiers' body, helmet and gear in navy. Everybody has the same shading and outline.",
+			"New games start without converts. The Mimic has to make the first one."
+		]
+	},
+	{
+		"version": "27 Dec, 15:36",
+		"title": "Power, grief, radio",
+		"notes": [
+			"Aim a gun at people and they react: they surrender and can be searched, run and yell, pull a knife or fight back.",
+			"Lights switch at once everywhere, also while spectating. Police, soldiers and residents press switches and open blinds.",
+			"A board in the main electrical room on 26 shows every floor's generator. Spectating shows what floor everybody is on.",
+			"Deaths leave a mark for weeks: bad sleep, less sanity, fear or anger. People also say what they think about.",
+			"Beat the Mimic in its hive and it moves a floor. People find the hive, tell each other, and soldiers attack it.",
+			"The police radio can be repaired with a part from floor 23. Cops and soldiers fall for the Mimic's faked calls.",
+			"Nobody searches the same flat twice, and they tell each other. People eat more, work more and talk less.",
+			"Signal flares are rare now, and the locker on the roof is empty."
+		]
+	},
+	{
+		"version": "27 Dec, 14:40",
+		"title": "Unstuck Mimic",
+		"notes": [
+			"The Mimic no longer gets stuck beside a running generator. It has one look at a machine that hums, then goes on hunting."
+		]
+	},
+	{
+		"version": "27 Dec, 14:34",
+		"title": "Power, police, converts",
+		"notes": [
+			"Only floor 25 starts with power. Elsewhere people have to get the generator running. One electrical scrap repairs a broken spark plug.",
+			"Police stop and question whoever they meet, and shoot whoever shows a gun. Starving officers rob people.",
+			"The police own three UV lights on stands. As a cop you can say where they go.",
+			"When the soldiers lose somebody, the rest leave within 24 hours. A signal flare brings them back.",
+			"Converts from day 1, four at most. They charge and scream.",
+			"After a kill the Mimic spares unarmed people for 1.5 days, never you. It can break welded vents.",
+			"People only interrupt you with a reason, and nobody trails after you.",
+			"At a door, E is for the door, also with people around. F3 hides the FPS counter."
+		]
+	},
+	{
+		"version": "27 Dec, 13:02",
+		"title": "Eyes in the building",
+		"notes": [
+			"New security room on floor 26, beside the elevator, with a wall of live screens. A staff card or a lockpick opens it.",
+			"The police have a control room too. It and the cells open with a police keycard. An officer at the screens calls it in when the Mimic walks past a camera.",
+			"Cameras belong to floors now: the police see floor 20, the hacker's app floors 25 and 26. No power on a floor, no picture.",
+			"USB sticks: rare finds that carry programs from one computer to another. One is always on floor 24.",
+			"Desktop computers can be used, but not carried. The gamer's has the hacker's programs.",
+			"A laptop fits into the bag. To use it, hold it in a hand.",
+			"The hacker starts on floor 23 now, in 2301."
+		]
+	},
+	{
+		"version": "27 Dec, 12:51",
+		"title": "Twice the speed",
+		"notes": [
+			"For testing: U or the button beside Console makes everything run twice as fast. Fights, sounds and people work out the same. If the computer cannot keep up, the button shows the real speed.",
+			"Ask anybody what they are doing. Friends tell you where they are going and why, people who don't trust you say less, and some lie.",
+			"Soldiers and police throw a plank over live wire puddles. Everyone can cross on it, you too. The Mimic breaks it when it walks over.",
+			"Residents no longer walk through live puddles. They go around or stay on their side.",
+			"Everybody holds a flashlight naturally now, with the elbow at the side.",
+			"Spectating: hide each panel with the arrow in its corner, or with L, S and R.",
+			"Doors open and close for the Mimic too. When it is after somebody, it throws them open."
+		]
+	},
+	{
+		"version": "27 Dec, 12:42",
+		"title": "Radios and doors",
+		"notes": [
+			"Doors open and close when people go through them, and you see them step in and out.",
+			"Every cop and soldier carries a hand radio, and you can take one from a body. The police and soldier careers start with one.",
+			"Switched on, you hear what they say to each other. It makes noise unless headphones are plugged in.",
+			"Press O to talk: ask where they are, report the Mimic, or call for help.",
+			"The Mimic can take a radio and talk through it. Sometimes it calls for help and waits for you there.",
+			"Soldiers leave green glowsticks at apartments they have cleared, police leave blue ones. They glow for 12 hours, then slowly fade.",
+			"The police base has violet lamps that run on the generator of floor 20. Ask an officer about them.",
+			"Lt. Kowalski carries the roof keycard now, not Sgt. Delgado."
+		]
+	},
+	{
+		"version": "27 Dec, 12:28",
+		"title": "Gas and fair play",
+		"notes": [
+			"Bodies give off gas after a day. It reaches one more room each day, and more bodies make it thicker. Any cloth mask is enough for level 1, level 2 needs an N95, level 3 a gas mask.",
+			"Residents cover their mouths, cough and move away from gas. Soldiers and police wear masks.",
+			"Soldiers and police radio it in when they see the Mimic. Residents who saw it warn every room over the intercom, and you can hear it.",
+			"The Mimic no longer moves faster behind your back, and it only knows about bodies and blinds what it saw.",
+			"Converts really travel to other floors.",
+			"Nobody knows who shot, who died or who lives where without having seen, heard or found it.",
+			"Nobody searches for the noise of your work when they saw you start it.",
+			"Near the end of a hall, a faint arrow shows which hall comes next."
+		]
+	},
+	{
+		"version": "27 Dec, 12:18",
+		"title": "Police and yelling",
+		"notes": [
+			"Cops have a real stock, stay at their base on day 1, then scavenge in pairs, and draw pistols when the shells run out.",
+			"Their base has an office, storage, barracks and two cells. Lt. Nina Kowalski runs it, trades and has work for you.",
+			"Cops ask for ID, you too. Strangers sit in a cell for a while. Residents they took in no longer yell at you to leave.",
+			"All vents on floor 20 are welded. Cops hear the Mimic work on one and wait.",
+			"People come to you and start talking. Y yells: soldiers and cops call back or come, and the Mimic hears it across floors.",
+			"Soldiers ask for ID, send people home, and evacuate one floor at a time. Blood tests take 3 hours. Rynn no longer runs on the spot.",
+			"The light on your gun reflects off walls and floor. Soldiers' night goggles glow green.",
+			"Console, new page Factions: what every group has in stock, with graphs."
+		]
+	},
+	{
+		"version": "27 Dec, 12:07",
+		"title": "Minimap",
+		"notes": [
+			"A small, faint plan of your floor at the upper left. Rooms are red while something was not searched, blue once everything was. Doors you found locked are red. M hides it.",
+			"The heavy man no longer falls apart with a flashlight, and whoever sits down lays it on the floor.",
+			"People who follow you keep their lights on in the dark.",
+			"Police vests no longer shake, and the police on floor 20 really work on the barricade, with a crowbar and a strap.",
+			"Fixed the gap in Rynn's and Wells's gas masks when they kneel or crawl. Night goggles stay down.",
+			"Handcuffs are visible. You and others can put your hands up, kneel or lie down.",
+			"Nobody keeps checking the tracks of friends, or of people they just watched leave.",
+			"People say Officer Boyd instead of only Officer."
+		]
+	},
+	{
+		"version": "27 Dec, 11:54",
+		"title": "Watch and listen",
+		"notes": [
+			"Spectating: everybody is in a list at the left, one click watches them, and stats and events stay in view. L hides the list.",
+			"NPCs in the console opens this screen.",
+			"Space or Stop time freezes the game while you read.",
+			"Listen in: soldiers and cops now have their own conversations with the people who live here, about tests, food, handcuffs and what they have seen.",
+			"Soldiers' gas masks no longer have see-through gaps when they kneel or crawl."
+		]
+	},
+	{
+		"version": "27 Dec, 11:41",
+		"title": "Orders and wallets",
+		"notes": [
+			"Friends can be asked to come along. Press V to tell whoever follows you what to do: fix the power, find things, keep watch, clear the stairs, board up a door, come back, or stop following you.",
+			"Everybody starts with a wallet, with the keycard of their home in it. Keycards and IDs you pick up go into it by themselves. Click it in the inventory to open it.",
+			"Residents who are asleep when the game starts lie in their beds. You can sleep on the mattress in 2406.",
+			"Soldiers need 5 hours to repair the elevator and 2 hours for each generator.",
+			"Skid marks look like dark rubber scuffs that fade out.",
+			"Fixed: a helicopter was heard long after it had passed, when you came back from watching somebody.",
+			"You can hear the soldiers' helicopter land and take off from inside the building, quieter on each floor further down."
+		]
+	},
+	{
+		"version": "27 Dec, 11:23",
+		"title": "Tenants and voices",
+		"notes": [
+			"Every tenant has an age, a move-in year and a short story. Read them in the Residents program on any computer.",
+			"The woman in 2606 has a name: Irene Calder, court interpreter. Old saves get it too.",
+			"Only people near you, at your door or on the radio get a full speech box. Voices from further off are one small line with an arrow.",
+			"Your own words and boxes you have read go away sooner. L still shows everything. The sound list is shorter.",
+			"The furniture on the stairs above floor 20 takes 20 hours to clear instead of 48. An axe still halves it.",
+			"Every vent on floor 20 is welded shut and the elevator never stops there. The stairs are the only way."
+		]
+	},
+	{
+		"version": "27 Dec, 11:01",
+		"title": "Sunlight",
+		"notes": [
+			"Sunlight weakens the Mimic more than a flashlight. Raised blinds let it in."
+		]
+	},
+	{
+		"version": "27 Dec, 10:47",
+		"title": "Point-blank",
+		"notes": [
+			"Shots at point-blank range no longer pass through the Mimic.",
+			"The Mimic runs after 8 to 10 hits from a shotgun, or 20 to 40 from a pistol or MP5, including yours. Lamps on it still make bullets count for more."
+		]
+	},
+	{
+		"version": "27 Dec, 10:37",
+		"title": "One per floor",
+		"notes": [
+			"One living resident per floor now, and everybody on floor 26.",
+			"Residents can escape by themselves. They clear furniture, chains and gates faster, and can break open the steel door to the roof. It stays open for you too.",
+			"A resident's flare on the roof brings a helicopter that picks up whoever stands there and leaves again.",
+			"Residents waiting on the roof get in when the soldiers fly out.",
+			"Whoever finds no flare in the flats tries the roof instead."
+		]
+	},
+	{
+		"version": "27 Dec, 09:57",
+		"title": "Door to door",
+		"notes": [
+			"Soldiers try to search the whole building. They set their own pace from the floors left, the daylight left and who they noticed on a floor.",
+			"When they are behind they knock once per door and move on. With time to spare they knock again later.",
+			"Conner hunts for people who ran from the blood test. Rynn stays with those in the camp."
+		]
+	},
+	{
+		"version": "27 Dec, 05:33",
+		"title": "Cornered",
+		"notes": [
+			"Residents with a gun shoot at the Mimic when it stands between them and the way out. As long as a way is free they run.",
+			"Residents who hide with a gun point it, and their light, at what they hear coming.",
+			"Whoever steps back from the Mimic while shooting no longer jitters between stepping and aiming."
+		]
+	},
+	{
+		"version": "27 Dec, 03:54",
+		"title": "Ways out",
+		"notes": [
+			"Residents want to get out of the building. Some work their way down to the cops, some try for the roof, some look for a flare, some board up.",
+			"They only know what they have read, seen or been told. Notes and leaflets change their plans, and they talk about them.",
+			"They break open gates, doors and furniture. That takes hours and is loud, and the way stays open for you too.",
+			"Whoever makes it to the checkpoint is taken in by the cops and gets a meal and water if there is any.",
+			"Driving the Mimic off only buys an hour. It heals in its nest and comes back where it last knew somebody to be.",
+			"Spectating shows what each person has heard of a way out and what they plan."
+		]
+	},
+	{
+		"version": "27 Dec, 03:19",
+		"title": "Converts on the hunt",
+		"notes": [
+			"If Rynn dies, Wells goes on alone, floor after floor. If Wells dies, Rynn backs out.",
+			"The last soldier has 24 hours to bring residents to the helicopter, then he takes off. Only a flare brings him back, with two Marines in grey.",
+			"A nurse the soldiers rescue works as their medic. As a nurse you can dress a soldier's wound.",
+			"Converts hunt the residents now. They follow people, call for help, go from door to door and drag the dead to the nest.",
+			"What a convert sees, the Mimic knows. The first convert can appear on day 1.",
+			"Everybody makes out a little in the dark. Keep still or keep away to stay hidden."
+		]
+	},
+	{
+		"version": "27 Dec, 02:54",
+		"title": "See all about everybody",
+		"notes": [
+			"Spectating shows all about a person: talk, memories, events, ties, graphs. Keys 1 to 8.",
+			"The talk box sorts what you can say by topic. Tell people your name, and they greet you with it.",
+			"People trade with each other. Whoever is out of food or water knocks at doors and offers something.",
+			"Evidence up to half an hour old tells everybody everything. Most residents only care about the Mimic's tracks.",
+			"The police repair the power on their floor first. As a Police Officer you can ask each cop to follow you.",
+			"Cops order you to put a gun away. It takes 14 full shotgun hits to beat the Mimic on day 1, up to 24 later.",
+			"The stairwell door on 22 can be picked. Police notices hang on 21, 23 and 24.",
+			"On days 1 and 2 a Navy helicopter drops leaflets about the evacuation."
+		]
+	},
+	{
+		"version": "27 Dec, 02:22",
+		"title": "The big test version",
+		"notes": [
+			"The Mimic searches rooms where it suspects people through the vents and hunts about two people a day. A closet fools it once.",
+			"Most luxury flats have metal doors: no kicking, no lockpick. Use the vents, the balcony, a card or the breaker.",
+			"Floor 26 has the main electrical room. The Mimic goes for it every 5 to 7 days, and you can repair it.",
+			"Soldiers break through blocked halls and stop running in and out of one door. Furniture blocks the stairs from 23 to 22.",
+			"Residents make friends, move in together and argue. You can say more to them.",
+			"Glowsticks, three flashlights for the hand, and a light on shotgun and P12. F switches them.",
+			"What people say stays until you had time to read it. Click a box or press L for everything said lately.",
+			"New page Log in the test console: who died, of what, where and when. People can starve again."
+		]
+	},
+	{
+		"version": "27 Dec, 00:23",
+		"title": "Police know their own",
+		"notes": [
+			"The police recognize a Police Officer as one of their own. They greet you at the checkpoint on floor 20 and only shoot at you if you attack them or kill somebody before their eyes."
+		]
+	},
+	{
+		"version": "27 Dec, 00:11",
+		"title": "Sounds and gunshots",
+		"notes": [
+			"Sounds show on the left: what it was, from which side and how long ago. Intercoms ring much louder and wake you.",
+			"Signal flares only lie on the roof, three in a red locker. Lit on your balcony, one brings the soldiers to your door on any floor.",
+			"The Soldier and the Pilot have a military ID at home. Read its number over the intercom, and they fetch you at once.",
+			"Floor 20 is shut off: furniture on the stairs, spikes outside. Clearing it takes 48 hours, and the police work on it from their side.",
+			"Rarely, a desperate resident stabs another one. A bandage within 6 hours saves whoever lies there.",
+			"People who are shot stagger, hold the wound and fall. Uniforms taken off soldiers look exactly like theirs.",
+			"Residents, soldiers and police leave footprints and blood. The monster follows them, and so can you."
+		]
+	},
+	{
+		"version": "27 Dec, 00:09",
+		"title": "Heard no longer freezes",
+		"notes": [
+			"Opening Heard on the phone no longer freezes the game when somebody with a long name has spoken.",
+			"Saves in which this happened work again."
+		]
+	},
+	{
+		"version": "26 Dec, 23:21",
+		"title": "Floor 22 and generators",
+		"notes": [
+			"Floor 22 is a luxury floor with four two-storey apartments and windows in the halls. Climb down from a balcony on 23 with a sheet rope.",
+			"Every floor has a machine room with a generator that needs a spark plug. The elevator only runs between floors that have power.",
+			"The soldiers land on day 2 without a flare, stay three days, and come back after one. A flare sends them to its floor.",
+			"The Mimic lifts anybody without body armor by the throat, also out of their beds. Most people it catches die.",
+			"People react to a gun in your hands, and more when you point it at them.",
+			"Everybody on floor 26 is alive at first. Residents get hungry faster, and the dead lie somewhere else in every game.",
+			"Ask anybody: \"Did you hear anything nearby?\" Some of them lie.",
+			"Every piece of clothing has a black line around it."
+		]
+	},
+	{
+		"version": "26 Dec, 23:01",
+		"title": "Police and floor 27",
+		"notes": [
+			"Three NYPD officers in full tactical gear hold the checkpoint on floor 20. They look for a flare, scrap and spark plugs, and bring people in.",
+			"Bring the police a signal flare and they give you a shotgun. The card for the roof door is on one of them, dead or alive.",
+			"There is a construction site between floor 26 and the roof.",
+			"Threaten people with R: tell them to leave the floor, the hall or the flat. With a knife or gun almost everybody goes, unless they are armed too.",
+			"Some ask to pack first. If you say no, their food stays behind.",
+			"Yell at anybody to get out of your apartment. Everything on the floor hears it.",
+			"The monster can always tell whose trail it is on, and stays with that one person. With perception 5 you can tell it too."
+		]
+	},
+	{
+		"version": "26 Dec, 22:39",
+		"title": "Wait in line and trade",
+		"notes": [
+			"The blood test takes 4 hours, one person at a time. Everyone else waits in line, and you can leave: they knock on your door when it's your turn.",
+			"If the soldiers like you, you can ask to go first. The others won't like it.",
+			"Something that isn't human may stand in that line. If you catch it, tell the medic. The Mimic may watch the line too.",
+			"Say \"Let's trade.\" to people, and their spare things lie beside yours. Giving raises your reputation, taking spends it.",
+			"Residents write on a message board on the computers: what they saw, who died and what they learned. It needs power on floor 26.",
+			"The radios are redrawn, and their dial lights up amber, or red when it turned itself on."
+		]
+	},
+	{
+		"version": "26 Dec, 22:26",
+		"title": "Blood and a new pilot",
+		"notes": [
+			"The pilot is redrawn, with a worn leather jacket and a sheepskin collar.",
+			"Reyes works on the helicopter with her hands now, and checks it by day between rounds.",
+			"Blood is a stat now, for you and everybody else. Wounds bleed until they are dressed.",
+			"With too little blood you are slow and no longer heal. Food and water bring it back.",
+			"Blood bags: give yourself one from the body screen, or ask the medic.",
+			"Give your cigarettes to Rynn, Wells or Reyes. It calms them down.",
+			"The Mimic sleeps half as long and heals faster, so it is back sooner.",
+			"Big fights run faster, and the picture freezes much less.",
+			"The chair in the stairwell of floor 22 is no longer crooked."
+		]
+	},
+	{
+		"version": "26 Dec, 22:11",
+		"title": "What you know",
+		"notes": [
+			"You learn about the monster by watching it, in person or on a camera. See Facts in the app Info.",
+			"Tell people and factions what you learned. They thank you with reputation, once per fact and group, and act on it.",
+			"See somebody rise from the dead and you can warn others about exactly that person.",
+			"People who follow somebody now keep up through doors, stairs and the elevator.",
+			"People at the soldiers' camp live on its supplies, and the soldiers radio Reyes for more.",
+			"The camp has medical supplies: each treatment by Rynn uses a bandage.",
+			"Teleport in debug mode is now a map: pick a floor, then click a room or any spot in a hall.",
+			"Fixed: ears and neck no longer show through the balaclava or below helmets."
+		]
+	},
+	{
+		"version": "26 Dec, 21:58",
+		"title": "Loud and quiet voices",
+		"notes": [
+			"People talk as loud as they are: quiet ones keep it down, and whoever loses their sanity starts to yell.",
+			"Small bars beside a name show how loud somebody is. Others hear it too, and so does the Mimic.",
+			"The soldiers let nobody up their rope to the roof without a clean blood test, and they no longer forget to guard it after you load a game."
+		]
+	},
+	{
+		"version": "26 Dec, 21:37",
+		"title": "Soldiers check for ID",
+		"notes": [
+			"No mask needed any more. An ID and a signal flare get you out.",
+			"Without an ID the soldiers cuff and test you, then send you home. Go out again and they shoot.",
+			"They shoot anyone with a gun in hand, except the police. Put it away in time and they stop.",
+			"Three in four residents have an ID. The others run and are shot, or are sent home.",
+			"The blood test takes six hours and one sample. The phone reminds you.",
+			"New start: the Criminal, a thief with a balaclava, armor, a pistol and no ID.",
+			"The Criminal's apartment has a bunker that not even the Mimic can enter.",
+			"The Criminal and the Hacker are on the soldiers' wanted list."
+		]
+	},
+	{
+		"version": "26 Dec, 21:18",
+		"title": "The Mimic moves",
+		"notes": [
+			"The Mimic lives in the laundry room on 23, and may move to 22 or 25 each week.",
+			"It makes about one convert a day, up to five. People it kills can get up as themselves.",
+			"The soldiers camp by the elevators for at least a full day on each floor.",
+			"Radios are back. They turn on when the Mimic is near. The intercom no longer warns you.",
+			"Call any room over the intercom. Residents may pick up, and the Mimic can learn to call.",
+			"Reyes brings supplies every morning and night, until her stock runs out.",
+			"There is one blood test kit. If the medic dies, find it on the body.",
+			"Ropes need strength: 4 to climb up, 3 to climb down. With 2 you get hurt, with 1 you can't.",
+			"Being seen taking supplies from the camp costs you their trust."
+		]
+	},
+	{
+		"version": "26 Dec, 21:13",
+		"title": "Squad teamwork",
+		"notes": [
+			"Soldiers share magazines, bandages and flashbangs with each other.",
+			"They call out reloads, wounds and the Mimic.",
+			"After surviving the Mimic together, people talk about it.",
+			"When one of them dies, the others may ask you to bring back the dog tag."
+		]
+	},
+	{
+		"version": "26 Dec, 21:06",
+		"title": "Lived-in floors",
+		"notes": [
+			"The checkpoint on floor 20 has a bag scanner, belt posts and police shields.",
+			"Floor 21 has pumps, buckets and peeling walls.",
+			"Floor 22 has washing lines, children's drawings and a stove.",
+			"Some of the new things can be searched."
+		]
+	},
+	{
+		"version": "26 Dec, 20:52",
+		"title": "Flares and a breaker",
+		"notes": [
+			"The Hacker has a keycard breaker for front doors, gates and floor 26. It uses up batteries.",
+			"The Shut-in Gamer starts with weeks of food, water, painkillers and bandages.",
+			"The Hacker and the Shut-in Gamer have no ID.",
+			"The main maintenance room is on floor 23, with signal flares in a red locker.",
+			"Some people in the building wrote about it on their laptops.",
+			"The first news article: the Navy explains how to be evacuated.",
+			"Residents look at a new flat before they move, and turn it down if it frightens them.",
+			"Residents who like you leave a note beside their old door saying where they went."
+		]
+	},
+	{
+		"version": "26 Dec, 20:26",
+		"title": "Floors down to 20",
+		"notes": [
+			"Floors 22, 21 and 20, with an abandoned police checkpoint on floor 20.",
+			"Seven careers: Office Worker, Pilot, Gamer, Hacker, Police Officer, Nurse, Soldier.",
+			"The other careers are neighbours now. Their apartments stay.",
+			"The Pilot is a civilian who can fly a helicopter left behind. Soldiers value that.",
+			"Offer the soldiers your help: run errands or keep watch, for supplies and trust.",
+			"A pump shotgun, for now only in the Console. Guns are held in both hands.",
+			"Motion sensors and tripod cameras. Connect them on any computer.",
+			"Residents go out more and keep less food at home.",
+			"Turned Reyes and the heavy man are redrawn after the designer's pictures."
+		]
+	},
+	{
+		"version": "26 Dec, 20:05",
+		"title": "Balconies and doors",
+		"notes": [
+			"The Mimic can be seen climbing down onto your balcony. Lower the blinds in time to keep it out.",
+			"If you talk to the Mimic through your door and send it away, it may break in.",
+			"People learn that the Mimic is calmer after a meal, and stop running from it then.",
+			"A soldier's first \"Contact!\" can be heard from much further away.",
+			"Kicking a door shows the whole foot."
+		]
+	},
+	{
+		"version": "26 Dec, 19:44",
+		"title": "From the old list",
+		"notes": [
+			"Duffel bag: holds the most of all bags, but digging in it takes time.",
+			"Tool belt: two more loops within reach. Throw from them with 5 and 6.",
+			"When you are very tired, things slip out of your hands.",
+			"Patience, a card game on every computer, calms you a little.",
+			"Eating, drinking, stoves and microwaves can be heard.",
+			"Bathrooms have small windows and a cabinet under the sink. Most blinds start closed.",
+			"The hacker's computer shows every camera, with the people in front of them.",
+			"A cloud of gas hangs in a hall on floors 23 and 24. Go around it, run or wear a mask.",
+			"Rooms with a body in them begin to smell after a day and a half. Rubbish bags can be carried."
+		]
+	},
+	{
+		"version": "26 Dec, 19:11",
+		"title": "Turned soldiers",
+		"notes": [
+			"A dead soldier the Mimic drags home may come back, still in uniform, and order you out.",
+			"Turned soldiers drop their gun, change, and are very hard to look at.",
+			"Contacts and Factions are now two tabs in one phone app, Info. Contacts lists only people.",
+			"The game runs smoother while the Mimic is hungry and bodies lie about."
+		]
+	},
+	{
+		"version": "26 Dec, 19:03",
+		"title": "MP5, uniforms and a medic",
+		"notes": [
+			"Take a soldier's MP5: both hands, automatic fire, recoil, 30-round magazines.",
+			"Take the uniform off a dead soldier and wear it: the best protection in the game.",
+			"Up close, soldiers know a dead friend's gear when they see you in it.",
+			"Rynn is a medic: he patches people up to 70 percent health. Only sleep heals the rest.",
+			"Whoever is hurt has blood on them until they are back at 90 percent health.",
+			"New games: one or two people are still alive on every floor. Nobody lives in your flat or next door.",
+			"New games: only two bodies lie in the building at the start.",
+			"People finish what they begin, and no short hitch when somebody dies."
+		]
+	},
+	{
+		"version": "26 Dec, 18:53",
+		"title": "No more cheats",
+		"notes": [
+			"Nobody cheats: the Mimic, converts, soldiers and residents know only what they see, hear, smell or are told.",
+			"Get away unseen, and they search where they last knew you.",
+			"Converts call for help. Whoever comes close is attacked. Whoever sees through it is hunted.",
+			"The Mimic no longer runs past people: it goes for them, or stops and looks them over.",
+			"People remember what you do to them, talk about it, and treat you by it. See the phone app Contacts.",
+			"Soldiers and robbers know your name: good deeds earn favors, bad ones get you shot on sight.",
+			"Soldiers test the residents they find. Rescued people stay with them and fly out."
+		]
+	},
+	{
+		"version": "26 Dec, 18:40",
+		"title": "Running with a gun",
+		"notes": [
+			"Running or crouching with a gun out no longer takes the body apart."
+		]
+	},
+	{
+		"version": "26 Dec, 18:29",
+		"title": "Aiming looks right",
+		"notes": [
+			"Arms, crouched faces and looking back are fixed on every outfit while a gun is out."
+		]
+	},
+	{
+		"version": "26 Dec, 18:14",
+		"title": "Residents live their days",
+		"notes": [
+			"People sleep in their beds now, head on the pillow, under a blanket.",
+			"They board up their door only after a real fright, and take the boards down when it is over.",
+			"They try to keep about five meals at home, and go looking for more when they have less.",
+			"By day they open the blinds at home. In the dark, or when they are afraid, they close them.",
+			"Brave ones try to get the power back on for their floor. They need a spark plug for it, and it can bite them.",
+			"Canned food is eaten with a spoon now, by you and by them. It takes about twice as long.",
+			"Less stutter while the Mimic carries off the dead."
+		]
+	},
+	{
+		"version": "26 Dec, 18:01",
+		"title": "Footprints and live wires",
+		"notes": [
+			"Walking past a body leaves bloody footprints. Everybody leaves them and can follow them, so wipe yours.",
+			"Everybody can crawl under the fallen ceiling now, the Mimic too. It takes each of them about four seconds.",
+			"Live wire puddles hurt everyone. People who notice one stay out and switch the power off.",
+			"Soldiers also repair the cable, turn the power back on and turn on lights.",
+			"With the power off you can mop the puddle up: hold E. A cloth, sheet or curtain is faster.",
+			"Most kitchens now have a knife or two. There is always one in your own."
+		]
+	},
+	{
+		"version": "26 Dec, 17:41",
+		"title": "Pistol and rising stats",
+		"notes": [
+			"A new pistol, the P12, replaces the Colt. You can walk forward and backward while aiming and shooting.",
+			"Your stats go up when you practise and when you read. The body screen shows how far you are.",
+			"Taking things apart needs strength. Picking locks needs perception: front doors of apartments ask for 3.",
+			"The round area you search with right click grows with perception.",
+			"Talking starts with a quiet \"Hey\": they stop, turn round and answer, unless they have no time for you.",
+			"Once you have looked at something, E moves on to what is left to do.",
+			"Right click on yourself offers just inventory, medical and phone.",
+			"No more lump behind the head when you look back.",
+			"Test console: the page NPCs shows what everybody does and why."
+		]
+	},
+	{
+		"version": "26 Dec, 17:16",
+		"title": "Civilians and the Bataan",
+		"notes": [
+			"Some residents are still alive, at most one per floor. They look for food and water, call out, beg at doors, board themselves in, move house or rob people. Nobody joins you.",
+			"Talk to them, feed them or kick in their door.",
+			"New lines for Rynn, Wells and Reyes: short, professional and clear about what to do next. Names are shown with rank.",
+			"They are Task Force Bataan now, from the USS Bataan in New York Harbor.",
+			"You can ask Rynn for the blood test at any time once they know you.",
+			"Fixed: in handcuffs, E climbs the elevator shaft again.",
+			"Seeing the Mimic costs 1 sanity a second, for you and everybody else. People who run low lose their nerve.",
+			"Nobody stands on bodies any more.",
+			"The window camp on floor 26 is darker and moodier."
+		]
+	},
+	{
+		"version": "26 Dec, 16:55",
+		"title": "Radios and four stats",
+		"notes": [
+			"Everybody you can play has intelligence, agility, strength and perception, from 1 to 5. See the career page and the body screen.",
+			"Intelligence decides how well tracks are read, by you, the Mimic and the soldiers. The Mimic can set off the wrong way, and gets cleverer as it learns.",
+			"The Mimic's own tracks can be read with the right mouse button.",
+			"Whoever sees you go round a corner runs after you. Running leaves skid marks that show the way: wipe them, or run one way and sneak back.",
+			"Rynn, Wells and Reyes use their radios. Close to them you hear the other end.",
+			"Two new body types in the map maker, page People: a stooped old man and a heavy-set man.",
+			"Strong people fit more into a bag."
+		]
+	},
+	{
+		"version": "26 Dec, 16:28",
+		"title": "Voices and a screech",
+		"notes": [
+			"What people say appears in small colored boxes: who, from which side, and how long ago. Distance, walls and doors swallow words.",
+			"Call through a door, overhear people talking to each other, and read it all again in the phone's new app Heard.",
+			"The Mimic screeches the moment it is certain it sees you or a soldier. Close to it, that stuns you for half a second.",
+			"The elevator reaches every floor again, 26 included: E rides, R presses another button. Its top stop is in the room below the roof.",
+			"The soldiers' lamps are orange and shine to both sides.",
+			"Windows no longer have Look out. E raises and lowers the blinds."
+		]
+	},
+	{
+		"version": "26 Dec, 16:07",
+		"title": "The Mimic shows itself",
+		"notes": [
+			"The Mimic stays in its horror form. It only looks human when it has a plan.",
+			"Once it knows where you live, it may knock and ask for help as a neighbour. Ask it questions: it always gets something wrong.",
+			"Now and then it walks up to you in a hall as a neighbour.",
+			"You look where the mouse is, and the fog of war clears there.",
+			"Talking comes first near people. A right click shows the rest.",
+			"Litter you step on is crushed and goes silent, but shows that you came through.",
+			"The main menu lists what every update changed.",
+			"The test console has a search box for items.",
+			"The water tower looks its age, and people stand on one floor line."
+		]
+	},
+	{
+		"version": "26 Dec, 15:50",
+		"title": "Wells goes first",
+		"notes": [
+			"Wells walks in front, and Rynn looks back while following.",
+			"Soldiers hear banging on doors and vents being opened, and aim worse while the Mimic charges.",
+			"Three cloth masks: a torn rag, a sewn one in the laundry basket of 2403, and a red bandana in a drawer of 2401.",
+			"The People page of the map maker also shows Rynn, Wells, Reyes, the Mimic and its helpers. Change their values and set them back."
+		]
+	},
+	{
+		"version": "26 Dec, 15:33",
+		"title": "Redrawn masks",
+		"notes": [
+			"The N95, the respirator and the cloth mask follow the face."
+		]
+	},
+	{
+		"version": "26 Dec, 15:28",
+		"title": "Clouds and true sizes",
+		"notes": [
+			"Clouds and smoke are no longer cut along straight lines on some graphics cards.",
+			"Sitting and kneeling people are no longer as tall as standing ones.",
+			"Blood from shots and deaths stays."
+		]
+	},
+	{
+		"version": "26 Dec, 15:18",
+		"title": "Eyes and ears",
+		"notes": [
+			"Soldiers see and hear for themselves, follow evidence, and can lose you.",
+			"Bullets fly, and people remember what they saw.",
+			"A People page in the map maker, for your own characters and groups.",
+			"Make a spark plug from scrap. It lasts about a week.",
+			"16 new blood stains around the building.",
+			"In the Console you can watch the Mimic's helpers, and N switches night vision.",
+			"The Mimic always crawls in vents."
+		]
+	},
+	{
+		"version": "26 Dec, 14:52",
+		"title": "It looks like a neighbour",
+		"notes": [
+			"Mimics look like residents until they turn on you.",
+			"Portraits on a PDA for the soldiers and the pilot.",
+			"A gas mask that fits the face.",
+			"The pilot has black glasses and a new meal. Soldiers repair without a gun on the back."
+		]
+	},
+	{
+		"version": "26 Dec, 14:28",
+		"title": "Task Force America",
+		"notes": [
+			"The soldiers belong to Task Force America, with new lines for Rynn, Wells and Reyes.",
+			"A grey helicopter with a searchlight that burns the Mimic at night."
+		]
+	},
+	{
+		"version": "26 Dec, 14:13",
+		"title": "Light hurts it",
+		"notes": [
+			"The Mimic smokes and hisses in light, and is weaker there.",
+			"It crawls in and out of vents. There are new vents on the stairs and below the roof.",
+			"By day it stays inside.",
+			"It puts out the soldiers' generator before it attacks.",
+			"The people the soldiers escorted are gone, and so are hats.",
+			"Daylight is enough to read by."
+		]
+	},
+	{
+		"version": "26 Dec, 13:41",
+		"title": "Own map changes",
+		"notes": [
+			"Changes to the roof and the north hall of floor 25, made in the map maker.",
+			"Hats fit the head."
+		]
+	},
+	{
+		"version": "26 Dec, 13:27",
+		"title": "A small fix",
+		"notes": [
+			"Opening the map maker from the Console no longer causes an error."
+		]
+	},
+	{
+		"version": "26 Dec, 13:18",
+		"title": "Fights and map maker",
+		"notes": [
+			"The Mimic takes 20 to 40 shots. Beaten, it charges through or flees into a vent.",
+			"Guns are loud, and the soldiers fall back while shooting.",
+			"The helicopter and other noises draw the Mimic, also to floors 23 and 25.",
+			"A map maker in the main menu. Change the building or make your own."
+		]
+	},
+	{
+		"version": "26 Dec, 12:06",
+		"title": "Bodies brought home",
+		"notes": [
+			"The Mimic finishes dragging bodies home and sleeps less.",
+			"The soldiers clear the building from the roof down and drag their wounded to safety.",
+			"The Father makes its first helper on day 2 or 3.",
+			"A gas mask like the soldiers'.",
+			"The blackout comes between day 5 and 10."
+		]
+	},
+	{
+		"version": "26 Dec, 11:23",
+		"title": "Place it anywhere",
+		"notes": [
+			"Searching shows everything you carry and wear. Drag things both ways.",
+			"Right click any item and choose Place it.",
+			"The main use of a thing comes first.",
+			"The age of evidence is a guess, except for the police officer.",
+			"Coming home leads to your front door with every career."
+		]
+	},
+	{
+		"version": "26 Dec, 03:39",
+		"title": "The Father",
+		"notes": [
+			"The Mimic is now the Father. It lays traps, learns, and makes helpers who ask you for help.",
+			"Smash through thin walls, and hide behind furniture.",
+			"A lockpick works once. Four apartments have steel doors.",
+			"Vents join up round each floor.",
+			"Your bag shows beside whatever you search.",
+			"A signal flare calls the helicopter. The soldiers stay three days and carry their wounded."
+		]
+	},
+	{
+		"version": "26 Dec, 02:19",
+		"title": "Careers and floor 23",
+		"notes": [
+			"16 careers, each with a flat and an outfit. You can play as a man or a woman.",
+			"Floor 23, with gates and a body in a random hall.",
+			"Loot changes with every game.",
+			"A soldiers' checkpoint with a blood test. The helicopter can be stolen.",
+			"Fires and a gunfight in the city during the first week.",
+			"A list of residents on every computer.",
+			"Wider closets, and a preview when you place things."
+		]
+	},
+	{
+		"version": "25 Dec, 23:31",
+		"title": "The soldiers' camp",
+		"notes": [
+			"Soldiers camp on floor 26 with a pilot and a generator. Call them down with your intercom.",
+			"The Mimic creeps through the vents and watches the camp.",
+			"Your own Colt 45. Three quick hits drive the Mimic off."
+		]
+	},
+	{
+		"version": "25 Dec, 21:53",
+		"title": "A quieter walk",
+		"notes": [
+			"Walking is faster, quieter and leaves half the tracks.",
+			"The waiting helicopter no longer wakes the Mimic.",
+			"Your ID and the computer's code are in your jacket.",
+			"No more imagined footprints in the air."
+		]
+	},
+	{
+		"version": "25 Dec, 21:29",
+		"title": "Computers with a desktop",
+		"notes": [
+			"Computers have windows, Mail, Files, News, Notes, a Calendar and Settings.",
+			"Your ID has your picture. Show it to the soldiers.",
+			"Right click works on things inside containers.",
+			"The sleeping bags in the halls can be used and rolled up.",
+			"Picking up litter simply removes it."
+		]
+	},
+	{
+		"version": "25 Dec, 21:10",
+		"title": "The test console",
+		"notes": [
+			"A Console button at the top left while Debug mode is on.",
+			"The machine gun on the roof is gone."
+		]
+	},
+	{
+		"version": "25 Dec, 21:00",
+		"title": "The suitcase moves",
+		"notes": [
+			"The suitcase on the roof is gone. What was in it lies on the table there."
+		]
+	},
+	{
+		"version": "25 Dec, 20:55",
+		"title": "Small things are real",
+		"notes": [
+			"Lamps, vases, books, mugs, bowls and photos can be taken and stood somewhere else.",
+			"The Mimic can knock at your door like a soldier.",
+			"Answer soldiers through the door."
+		]
+	},
+	{
+		"version": "25 Dec, 20:22",
+		"title": "The way to the roof",
+		"notes": [
+			"The last stairs are gone. Craft a hook for the high grille and pry the sealed door open with a crowbar.",
+			"Soldiers rope down to floor 26, check names, and can be talked to.",
+			"One night an explosion cuts the power and water. Generators bring them back.",
+			"Grime, washing with bottled water, and mirrors."
+		]
+	},
+	{
+		"version": "25 Dec, 19:44",
+		"title": "Rynn and Wells",
+		"notes": [
+			"Two soldiers, James Rynn and Conner Wells, guard the roof and knock on doors.",
+			"You can click the lines of the action card.",
+			"A lock tells you what to do next."
+		]
+	},
+	{
+		"version": "25 Dec, 19:33",
+		"title": "Choosing fixed",
+		"notes": [
+			"Fixed choosing with the right button held, which went round in circles.",
+			"Your status bars stay visible while you search."
+		]
+	},
+	{
+		"version": "25 Dec, 19:25",
+		"title": "A helicopter that lands",
+		"notes": [
+			"A military post on the roof, and a helicopter that lands.",
+			"Daylight windows in the halls of floor 26.",
+			"Cans can be picked up from further away."
+		]
+	},
+	{
+		"version": "25 Dec, 19:14",
+		"title": "Furniture in front",
+		"notes": [
+			"A first test of furniture that stands in front of you: your sofa, a bed in 2404 and a table in 2601."
+		]
+	},
+	{
+		"version": "25 Dec, 19:08",
+		"title": "Webs, flies and rats",
+		"notes": [
+			"Webs, spiders, dust, flies and rats. Rats run away before the Mimic comes."
+		]
+	},
+	{
+		"version": "25 Dec, 19:07",
+		"title": "28 days",
+		"notes": [
+			"Escape by helicopter from the roof on days 1, 2, 14 and 28.",
+			"The city goes dark over the first days.",
+			"Searching opens one box with everything in it.",
+			"Closets are small rooms you walk into.",
+			"The Mimic has moods and gets hungry. You can shut it in.",
+			"A short rope lets you climb between floors in the vents, and a welder seals a vent."
+		]
+	},
+	{
+		"version": "25 Dec, 17:29",
+		"title": "The workshop",
+		"notes": [
+			"Your home has a workshop with a work table and outlets.",
+			"The hacker's tracking device, laptop and workbench can be carried home.",
+			"A body outside 2504 has a keycard.",
+			"Brooms, cleaner, gloves and felt shoes. Clothes show what they do.",
+			"Tips on the phone."
+		]
+	},
+	{
+		"version": "25 Dec, 17:09",
+		"title": "Hands on",
+		"notes": [
+			"Point at anything and scroll through what you can do.",
+			"Do screws, batteries, cans and wounds with the mouse.",
+			"The first meeting with the Mimic is a chase. It smells you and follows you through doors. A glass bottle stuns it.",
+			"Keycards for front doors, door repairs, and inner locks.",
+			"Room temperature, heaters and coolers.",
+			"Medicine, gas masks, bad air in 2408 and alarms on floor 26.",
+			"If you die, you wake up at home, worse off."
+		]
+	},
+	{
+		"version": "25 Dec, 16:06",
+		"title": "Softer sounds",
+		"notes": [
+			"The shower and the generator are about half as loud.",
+			"The flashlight goes off in the shower.",
+			"Your feet stay on the floor while you drink, and on the steps of the stairs."
+		]
+	},
+	{
+		"version": "25 Dec, 15:45",
+		"title": "A small fix",
+		"notes": [
+			"The list of actions no longer covers the line with the keys."
+		]
+	},
+	{
+		"version": "25 Dec, 15:44",
+		"title": "Stairs and fire escape",
+		"notes": [
+			"Stairs you walk on, a fire escape, apartment 2606 and a maintenance room.",
+			"Litter, bins, intercoms, showers and standing on the balcony.",
+			"A list of actions for every piece of furniture.",
+			"The map has a tab for each floor.",
+			"A bolder Mimic that guards its nest and is awake at night.",
+			"Several saved games, a debug mode with teleport, and the version number in the menu."
+		]
+	},
+	{
+		"version": "25 Dec, 13:24",
+		"title": "The roof",
+		"notes": [
+			"You can stand on the roof above floor 26.",
+			"Fixed falls from the rope on slow computers."
+		]
+	},
+	{
+		"version": "25 Dec, 13:09",
+		"title": "Floor 26",
+		"notes": [
+			"Two halls and three luxury apartments with an upstairs.",
+			"A chain on the stairs, a key card, night goggles and other rare things."
+		]
+	},
+	{
+		"version": "25 Dec, 12:52",
+		"title": "New furniture",
+		"notes": [
+			"Clean and flat furniture in every apartment except the first."
+		]
+	},
+	{
+		"version": "25 Dec, 12:48",
+		"title": "Carrying things",
+		"notes": [
+			"Carry things home and break furniture into boards.",
+			"A sleeping bag, and a pocket radio with headphones.",
+			"Some beds are better than others.",
+			"The Mimic learns to use the vents."
+		]
+	},
+	{
+		"version": "25 Dec, 12:29",
+		"title": "Vents",
+		"notes": [
+			"Crawl through a duct behind the rooms of each floor. A screwdriver opens the grilles.",
+			"The Mimic backs away from light and watches you, or follows you home.",
+			"Drink and fill bottles from where you stand. Hold E to go on."
+		]
+	},
+	{
+		"version": "25 Dec, 12:15",
+		"title": "Sprint fixed",
+		"notes": [
+			"Shift always runs unless a leg is broken.",
+			"The lights outside go out with the power.",
+			"New game is in the pause menu, and the old save is kept."
+		]
+	},
+	{
+		"version": "25 Dec, 11:50",
+		"title": "The Mimic stops camping",
+		"notes": [
+			"It comes in waves, then goes far away. It sleeps and eats by the clock.",
+			"Alarm clocks, a haunted radio, crafting, and a map on the phone.",
+			"Front doors lock from inside.",
+			"Faster throwing and sneaking."
+		]
+	},
+	{
+		"version": "25 Dec, 10:59",
+		"title": "Stun it with light",
+		"notes": [
+			"The flashlight in its face stuns the Mimic, a little less every time."
+		]
+	},
+	{
+		"version": "25 Dec, 10:50",
+		"title": "Tracks and ropes",
+		"notes": [
+			"Every apartment has a balcony, a bathroom and a kitchen.",
+			"Climb down on a rope of sheets. The elevator and the stair gate work.",
+			"Cooking, food that goes cold, and wet and dirty feet.",
+			"The Mimic is slower and follows tracks, blood and open doors. You can wipe tracks away."
+		]
+	},
+	{
+		"version": "25 Dec, 03:05",
+		"title": "Better hiding",
+		"notes": [
+			"Gasping in a hiding place carries less far, and you are warned when your breath runs out.",
+			"If the Mimic hears nothing at your hiding place, it looks elsewhere first."
+		]
+	},
+	{
+		"version": "25 Dec, 02:51",
+		"title": "Halls and shutter",
+		"notes": [
+			"Recesses in the halls look like recesses, and bright spots keep their colour.",
+			"The shutter can be pulled up by hand from inside."
+		]
+	},
+	{
+		"version": "25 Dec, 02:31",
+		"title": "Behind the scenes",
+		"notes": [
+			"Two open game windows no longer mix up their games when they restart."
+		]
+	},
+	{
+		"version": "25 Dec, 02:26",
+		"title": "Saving and menus",
+		"notes": [
+			"The game saves when you quit and at each new day. Dying goes back to the last save.",
+			"Main menu, pause menu and settings.",
+			"Six more apartments with keys and obstacles.",
+			"Fixed faults in walls and furniture."
+		]
+	},
+	{
+		"version": "25 Dec, 02:00",
+		"title": "Behind the scenes",
+		"notes": [
+			"The game restarts more reliably while it is being worked on. Nothing new to play."
+		]
+	},
+	{
+		"version": "25 Dec, 01:54",
+		"title": "Sound",
+		"notes": [
+			"Steps, doors, tools, the generator and the Mimic can be heard."
+		]
+	},
+	{
+		"version": "25 Dec, 01:49",
+		"title": "Two whole floors",
+		"notes": [
+			"Floors 25 and 24, with halls round four sides, rooms and stairs.",
+			"The Mimic lives on both floors and fears light.",
+			"Barricades, and an axe that breaks weak walls and furniture.",
+			"Notes, laptops, safes and the hacker's cameras."
+		]
+	},
+	{
+		"version": "25 Dec, 01:15",
+		"title": "Locks and power",
+		"notes": [
+			"Pick locks or kick doors in.",
+			"A gate, a spark box and a generator.",
+			"Drawn pictures for the kick and the axe."
+		]
+	},
+	{
+		"version": "25 Dec, 01:04",
+		"title": "Behind your back",
+		"notes": [
+			"You no longer see living things behind you.",
+			"A noise meter, the name of the place, and how visible you are.",
+			"Thrown things leave your hand and follow the arc you aimed."
+		]
+	},
+	{
+		"version": "25 Dec, 01:02",
+		"title": "A drawn throw",
+		"notes": [
+			"New pictures for the overarm throw, in every outfit."
+		]
+	},
+	{
+		"version": "25 Dec, 00:53",
+		"title": "Calmer lamps",
+		"notes": [
+			"Lamps near the Mimic never dip twice within a second."
+		]
+	},
+	{
+		"version": "25 Dec, 00:48",
+		"title": "Throwing",
+		"notes": [
+			"Take something from a pocket with 1 to 4, aim with the left mouse button and let go.",
+			"It makes noise where it lands."
+		]
+	},
+	{
+		"version": "25 Dec, 00:45",
+		"title": "Lights die around it",
+		"notes": [
+			"Lamps fail near the Mimic, a murk hides it, and it glitches more."
+		]
+	},
+	{
+		"version": "25 Dec, 00:37",
+		"title": "The phone",
+		"notes": [
+			"The journal is an app on a phone you carry. Its screen lights up the dark a little."
+		]
+	},
+	{
+		"version": "25 Dec, 00:32",
+		"title": "The Mimic changes",
+		"notes": [
+			"It has long limbs, a long face and a glitch.",
+			"Dark shapes close to the camera give rooms more depth.",
+			"Signs and screens have wide halos."
+		]
+	},
+	{
+		"version": "25 Dec, 00:25",
+		"title": "The first Mimic",
+		"notes": [
+			"It hears you, searches, breaks doors, grabs you, and loses interest."
+		]
+	},
+	{
+		"version": "25 Dec, 00:18",
+		"title": "A small fix",
+		"notes": [
+			"Looking closely no longer trips over things you already took."
+		]
+	},
+	{
+		"version": "25 Dec, 00:14",
+		"title": "TV and whisky",
+		"notes": [
+			"Watching TV calms you. Whisky does too, with a hangover.",
+			"With very little sanity you see things that are not there."
+		]
+	},
+	{
+		"version": "25 Dec, 00:11",
+		"title": "A cursor of its own",
+		"notes": [
+			"The cursor is a ring in rooms and a hand in the bag.",
+			"The kitchen light has a switch you can see."
+		]
+	},
+	{
+		"version": "25 Dec, 00:07",
+		"title": "Tired eyes",
+		"notes": [
+			"Looking closely gets slower the more tired you are."
+		]
+	},
+	{
+		"version": "25 Dec, 00:05",
+		"title": "Faster eyes",
+		"notes": [
+			"Looking closely shows more of the room and works faster."
+		]
+	},
+	{
+		"version": "25 Dec, 00:03",
+		"title": "Everything answers",
+		"notes": [
+			"Every cabinet and object in the apartment can be pointed at.",
+			"Kitchen cabinets and a desk drawer to search.",
+			"Make a splint from a slat and a rag."
+		]
+	},
+	{
+		"version": "24 Dec, 23:56",
+		"title": "Looking closely",
+		"notes": [
+			"Hold the right mouse button to look closely.",
+			"A tripwire and a loose ceiling wait in the hallway.",
+			"Point at things and click to use them."
+		]
+	},
+	{
+		"version": "24 Dec, 23:46",
+		"title": "Journal and alarm",
+		"notes": [
+			"A journal, daily calories and a watch with an alarm."
+		]
+	},
+	{
+		"version": "24 Dec, 23:43",
+		"title": "Injuries",
+		"notes": [
+			"A Body screen with six limbs, cuts, deep wounds, sprains, fractures, burns and infection.",
+			"Treat them with what you carry."
+		]
+	},
+	{
+		"version": "24 Dec, 23:38",
+		"title": "Needs and sanity",
+		"notes": [
+			"Needs and sanity have small bars and icons.",
+			"Taps, the toilet and sleeping work.",
+			"Short names with a line to the thing you would use."
+		]
+	},
+	{
+		"version": "24 Dec, 23:35",
+		"title": "A tidier hallway",
+		"notes": [
+			"Fewer things, at their true size, and none in front of doors.",
+			"The lamps stand further apart, and smoke drifts through their light."
+		]
+	},
+	{
+		"version": "24 Dec, 23:32",
+		"title": "Drinking from a tap",
+		"notes": [
+			"You lean down to drink from a tap, in every outfit."
+		]
+	},
+	{
+		"version": "24 Dec, 23:23",
+		"title": "Signs of panic",
+		"notes": [
+			"The hallway shows what people left behind, with a smashed vending machine.",
+			"The green chair is gone.",
+			"New icons for your condition, sanity included."
+		]
+	},
+	{
+		"version": "24 Dec, 23:19",
+		"title": "Lights stay on",
+		"notes": [
+			"Fixed lights and shadows that went out when you walked away from them.",
+			"Turning is a little slower, so each pose can be seen."
+		]
+	},
+	{
+		"version": "24 Dec, 23:13",
+		"title": "Clearer words",
+		"notes": [
+			"What you wear is described more clearly."
+		]
+	},
+	{
+		"version": "24 Dec, 23:09",
+		"title": "The item wheel",
+		"notes": [
+			"Right click an item to inspect, wear or combine it, or to change its batteries."
+		]
+	},
+	{
+		"version": "24 Dec, 23:07",
+		"title": "Flashlight and watch",
+		"notes": [
+			"The flashlight can be worn on the shoulder.",
+			"The time only shows while you wear a watch."
+		]
+	},
+	{
+		"version": "24 Dec, 23:03",
+		"title": "A drawn turn",
+		"notes": [
+			"You plant a foot and push off when you turn. Walking, sprinting and standing each have their own turn."
+		]
+	},
+	{
+		"version": "24 Dec, 22:56",
+		"title": "The windowless hallway",
+		"notes": [
+			"The hallway has no windows any more. It is dark, cluttered and lit only while the power is on.",
+			"Blinds on the balcony door, closed at the start."
+		]
+	},
+	{
+		"version": "24 Dec, 22:51",
+		"title": "Faster turning",
+		"notes": [
+			"Turning from side to side takes under 0.2 seconds."
+		]
+	},
+	{
+		"version": "24 Dec, 22:46",
+		"title": "Behind the scenes",
+		"notes": [
+			"Only a speed test was changed. Nothing new to play."
+		]
+	},
+	{
+		"version": "24 Dec, 22:42",
+		"title": "A smaller balcony",
+		"notes": [
+			"The balcony is small, made of concrete and seen from the side.",
+			"Smoother changes between sprinting, walking and stopping."
+		]
+	},
+	{
+		"version": "24 Dec, 22:30",
+		"title": "The first upload",
+		"notes": [
+			"The Office Worker's apartment with its bathroom, closet, doors and light switches.",
+			"Lean on the balcony railing and smoke a cigarette.",
+			"Fires and explosions in the city change slowly and softly.",
+			"Fixed gaps in the trousers."
+		]
+	}
+]

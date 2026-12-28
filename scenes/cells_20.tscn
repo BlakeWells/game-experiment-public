@@ -1,0 +1,415 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/outlet.gd" id="outlet"]
+[ext_resource type="Texture2D" path="res://art/cell_front.png" id="bars"]
+[ext_resource type="Script" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/wall_cells_20.png" id="2"]
+[ext_resource type="Script" path="res://scripts/pixel_text.gd" id="3"]
+[ext_resource type="Texture2D" path="res://art/cell_toilet.png" id="4"]
+[ext_resource type="Texture2D" path="res://art/cell_bench.png" id="5"]
+[ext_resource type="Script" path="res://scripts/stash.gd" id="6"]
+[ext_resource type="Texture2D" path="res://art/tallies.png" id="7"]
+[ext_resource type="Script" path="res://scripts/look_at.gd" id="8"]
+[ext_resource type="Script" path="res://scripts/pixel_light.gd" id="9"]
+[ext_resource type="Script" path="res://scripts/cell_door.gd" id="10"]
+[ext_resource type="Script" path="res://scripts/wall_camera.gd" id="11"]
+[ext_resource type="Texture2D" path="res://art/height_chart.png" id="12"]
+[ext_resource type="Texture2D" path="res://art/tray_table.png" id="13"]
+[ext_resource type="Texture2D" path="res://art/block_door.png" id="14"]
+[ext_resource type="Script" path="res://scripts/room_door.gd" id="15"]
+[ext_resource type="Script" path="res://scripts/note.gd" id="16"]
+[ext_resource type="Texture2D" path="res://art/pool_bench.png" id="17"]
+[ext_resource type="Script" path="res://scripts/light_switch.gd" id="18"]
+[ext_resource type="Script" path="res://scripts/litter.gd" id="19"]
+[ext_resource type="Shader" path="res://shaders/sway.gdshader" id="20"]
+
+[sub_resource type="ShaderMaterial" id="sway"]
+shader = ExtResource("20")
+
+[sub_resource type="ShaderMaterial" id="sway_fig"]
+shader = ExtResource("20")
+shader_parameter/strength = 1.8
+shader_parameter/speed = 0.7
+
+[node name="NYPDholdingcells" type="Node2D"]
+visibility_layer = 15
+script = ExtResource("1")
+place_name = "NYPD holding cells"
+floor_number = 20
+width = 1500.0
+walk_from = 66.0
+walk_to = 1434.0
+window_top = 139.0
+ceiling = 112.0
+city_y = 128.0
+gloom = 0.03
+reflection = 0.7
+lamps_work_by_day = true
+power = true
+section = "res://scenes/hall_20_north.tscn"
+
+[node name="Wall" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("2")
+centered = false
+position = Vector2(0, 0)
+
+[node name="Outlet1" type="Node2D" parent="."]
+position = Vector2(397, 275)
+script = ExtResource("outlet")
+
+[node name="Outlet2" type="Node2D" parent="."]
+position = Vector2(706, 275)
+script = ExtResource("outlet")
+
+[node name="Outlet3" type="Node2D" parent="."]
+position = Vector2(1103, 275)
+script = ExtResource("outlet")
+
+[node name="Text1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(74, 166)
+script = ExtResource("3")
+text = "1"
+color = Color(0.722, 0.753, 0.769, 1)
+pixel_size = 4
+
+[node name="CellToilet1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("4")
+centered = false
+position = Vector2(58, 228)
+
+[node name="CellBench1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("5")
+centered = false
+position = Vector2(128, 260)
+
+[node name="Mat1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(208, 266)
+script = ExtResource("6")
+what = "mat"
+holds = PackedStringArray("lockpick")
+reach = 30.0
+label_at = Vector2(0, -22)
+grab = Vector2(70, 16)
+
+[node name="Tallies1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("7")
+centered = false
+position = Vector2(250, 186)
+
+[node name="Look1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(280, 198)
+script = ExtResource("8")
+verb = "Look at the scratches"
+lines = PackedStringArray("Somebody counted. Not days, there are too many for that.")
+grab = Vector2(34, 18)
+label_at = Vector2(0, -24)
+reach = 26.0
+
+[node name="Lamp1Case" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 201.0
+offset_top = 112.0
+offset_right = 229.0
+offset_bottom = 115.0
+color = Color(0.184, 0.204, 0.235, 1)
+
+[node name="Lamp1Shine" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 204.0
+offset_top = 115.0
+offset_right = 226.0
+offset_bottom = 118.0
+color = Color(0.86, 0.97, 1, 1)
+
+[node name="Lamp1" type="Node2D" parent="."]
+position = Vector2(215, 117)
+script = ExtResource("9")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.7
+shine = NodePath("../Lamp1Shine")
+reach = 380.0
+spread = 1.4
+flicker = 0.0
+switched_on = false
+
+[node name="Cell1" type="Node2D" parent="." groups=["cell_doors"]]
+visibility_layer = 1
+position = Vector2(390, 0)
+script = ExtResource("10")
+number = 1
+
+[node name="Camera1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(750, 112)
+script = ExtResource("11")
+camera_name = "Police cells"
+
+[node name="HeightChart1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("12")
+centered = false
+position = Vector2(450, 150)
+
+[node name="Look2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(482, 210)
+script = ExtResource("8")
+verb = "Look at the chart"
+lines = PackedStringArray("Five feet, six feet. One mark is above the top line, with a question mark.")
+grab = Vector2(30, 56)
+label_at = Vector2(0, -24)
+reach = 26.0
+
+[node name="TrayTable1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("13")
+centered = false
+position = Vector2(540, 241)
+
+[node name="Look3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(598, 254)
+script = ExtResource("8")
+verb = "Look at the table"
+lines = PackedStringArray("Ink, cards, a box of gloves. They still take fingerprints. Habit, I guess.")
+grab = Vector2(52, 24)
+label_at = Vector2(0, -24)
+reach = 26.0
+
+[node name="Leaf1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("14")
+centered = false
+position = Vector2(720, 145)
+
+[node name="ToBase" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(749, 200)
+script = ExtResource("15")
+where = "Back to the office"
+leads_to = "res://scenes/checkpoint_20.tscn"
+arrive_at = "FromCells"
+metal = true
+label_at = Vector2(0, -48)
+
+[node name="FromBase" type="Marker2D" parent="."]
+position = Vector2(749, 316)
+
+[node name="Note1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(818, 188)
+script = ExtResource("16")
+title = "Holding"
+text = "No ID, no entry.
+They stay until I say so.
+Water every four hours.
+Talk to them.
+If one of them does not
+blink, get Delgado.
+
+N. K."
+
+[node name="PoolBench1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("17")
+centered = false
+position = Vector2(838, 244)
+
+[node name="Leaf2" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("14")
+centered = false
+position = Vector2(956, 145)
+
+[node name="ToHall" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(985, 200)
+script = ExtResource("15")
+where = "Out to the hall"
+leads_to = "res://scenes/hall_20_north.tscn"
+arrive_at = "FromCells"
+metal = true
+label_at = Vector2(0, -48)
+
+[node name="WayIn" type="Marker2D" parent="."]
+position = Vector2(985, 316)
+
+[node name="Text2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(972, 130)
+script = ExtResource("3")
+text = "HALL"
+color = Color(0.722, 0.753, 0.769, 1)
+pixel_size = 1
+
+[node name="Lamp2Case" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 546.0
+offset_top = 112.0
+offset_right = 574.0
+offset_bottom = 115.0
+color = Color(0.184, 0.204, 0.235, 1)
+
+[node name="Lamp2Shine" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 549.0
+offset_top = 115.0
+offset_right = 571.0
+offset_bottom = 118.0
+color = Color(0.86, 0.97, 1, 1)
+
+[node name="Lamp2" type="Node2D" parent="."]
+position = Vector2(560, 117)
+script = ExtResource("9")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.95
+shine = NodePath("../Lamp2Shine")
+reach = 380.0
+spread = 1.4
+flicker = 0.0
+switched_on = false
+
+[node name="Lamp3Case" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 886.0
+offset_top = 112.0
+offset_right = 914.0
+offset_bottom = 115.0
+color = Color(0.184, 0.204, 0.235, 1)
+
+[node name="Lamp3Shine" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 889.0
+offset_top = 115.0
+offset_right = 911.0
+offset_bottom = 118.0
+color = Color(0.86, 0.97, 1, 1)
+
+[node name="Lamp3" type="Node2D" parent="."]
+position = Vector2(900, 117)
+script = ExtResource("9")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.95
+shine = NodePath("../Lamp3Shine")
+reach = 380.0
+spread = 1.4
+flicker = 0.0
+switched_on = false
+
+[node name="Cell2" type="Node2D" parent="." groups=["cell_doors"]]
+visibility_layer = 1
+position = Vector2(1098, 0)
+script = ExtResource("10")
+number = 2
+
+[node name="Text3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1416, 166)
+script = ExtResource("3")
+text = "2"
+color = Color(0.722, 0.753, 0.769, 1)
+pixel_size = 4
+
+[node name="CellBench2" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("5")
+centered = false
+position = Vector2(1196, 260)
+
+[node name="Mat2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1276, 266)
+script = ExtResource("6")
+what = "mat"
+holds = PackedStringArray("shiv")
+reach = 30.0
+label_at = Vector2(0, -22)
+grab = Vector2(70, 16)
+
+[node name="CellToilet2" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("4")
+centered = false
+position = Vector2(1398, 228)
+
+[node name="Lamp4Case" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 1271.0
+offset_top = 112.0
+offset_right = 1299.0
+offset_bottom = 115.0
+color = Color(0.184, 0.204, 0.235, 1)
+
+[node name="Lamp4Shine" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 1274.0
+offset_top = 115.0
+offset_right = 1296.0
+offset_bottom = 118.0
+color = Color(0.86, 0.97, 1, 1)
+
+[node name="Lamp4" type="Node2D" parent="."]
+position = Vector2(1285, 117)
+script = ExtResource("9")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.7
+shine = NodePath("../Lamp4Shine")
+reach = 380.0
+spread = 1.4
+flicker = 0.4
+switched_on = false
+
+[node name="Switch1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(690, 212)
+script = ExtResource("18")
+what = "lights"
+lights = Array[NodePath]([NodePath("../Lamp1"), NodePath("../Lamp2"), NodePath("../Lamp3"), NodePath("../Lamp4")])
+reach = 22.0
+label_at = Vector2(0, -14)
+grab = Vector2(10, 12)
+
+[node name="Litter1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1110, 304)
+script = ExtResource("19")
+kind = "paper"
+
+[node name="Litter2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(966, 306)
+script = ExtResource("19")
+kind = "news"
+
+[node name="Litter3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(290, 309)
+script = ExtResource("19")
+kind = "paper"
+
+[node name="Litter4" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(1165, 314)
+script = ExtResource("19")
+kind = "can"
+
+[node name="CellFront1" type="Sprite2D" parent="."]
+z_index = 2
+visibility_layer = 1
+texture = ExtResource("bars")
+centered = false
+position = Vector2(40, 112)
+
+[node name="CellFront2" type="Sprite2D" parent="."]
+z_index = 2
+visibility_layer = 1
+texture = ExtResource("bars")
+centered = false
+position = Vector2(1110, 112)

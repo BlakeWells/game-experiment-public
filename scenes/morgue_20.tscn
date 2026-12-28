@@ -1,0 +1,251 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/outlet.gd" id="outlet"]
+[ext_resource type="Script" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/wall_morgue_20.png" id="2"]
+[ext_resource type="Texture2D" path="res://art/block_door.png" id="3"]
+[ext_resource type="Script" path="res://scripts/room_door.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/note.gd" id="5"]
+[ext_resource type="Texture2D" path="res://art/cold_rack.png" id="6"]
+[ext_resource type="Script" path="res://scripts/look_at.gd" id="7"]
+[ext_resource type="Texture2D" path="res://art/gurney.png" id="8"]
+[ext_resource type="Texture2D" path="res://art/paper_list.png" id="9"]
+[ext_resource type="Texture2D" path="res://art/cooler_fan.png" id="10"]
+[ext_resource type="Texture2D" path="res://art/steel_sink.png" id="11"]
+[ext_resource type="Script" path="res://scripts/stash.gd" id="12"]
+[ext_resource type="Script" path="res://scripts/pixel_light.gd" id="13"]
+[ext_resource type="Script" path="res://scripts/light_switch.gd" id="14"]
+[ext_resource type="Script" path="res://scripts/litter.gd" id="15"]
+[ext_resource type="Shader" path="res://shaders/sway.gdshader" id="16"]
+
+[sub_resource type="ShaderMaterial" id="sway"]
+shader = ExtResource("16")
+
+[sub_resource type="ShaderMaterial" id="sway_fig"]
+shader = ExtResource("16")
+shader_parameter/strength = 1.8
+shader_parameter/speed = 0.7
+
+[node name="NYPDcoldroom" type="Node2D"]
+visibility_layer = 15
+script = ExtResource("1")
+place_name = "NYPD cold room"
+floor_number = 20
+width = 1060.0
+walk_from = 66.0
+walk_to = 994.0
+window_top = 139.0
+ceiling = 112.0
+city_y = 128.0
+gloom = 0.02
+reflection = 0.7
+lamps_work_by_day = true
+power = true
+section = "res://scenes/hall_20_north.tscn"
+
+[node name="Wall" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("2")
+centered = false
+position = Vector2(0, 0)
+
+[node name="Outlet1" type="Node2D" parent="."]
+position = Vector2(229, 275)
+script = ExtResource("outlet")
+
+[node name="Outlet2" type="Node2D" parent="."]
+position = Vector2(779, 275)
+script = ExtResource("outlet")
+
+[node name="Leaf1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("3")
+centered = false
+position = Vector2(100, 145)
+
+[node name="ToBase" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(129, 200)
+script = ExtResource("4")
+where = "Out"
+leads_to = "res://scenes/checkpoint_20.tscn"
+arrive_at = "FromCold"
+metal = true
+label_at = Vector2(0, -48)
+
+[node name="FromBase" type="Marker2D" parent="."]
+position = Vector2(129, 316)
+
+[node name="Note1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(192, 186)
+script = ExtResource("5")
+title = "On the inside of the door"
+text = "Bag. Name. Time.
+If there is no name, write
+what they were wearing.
+Count them every night.
+
+If the number is wrong,
+lock this door and wake me.
+
+N. K."
+
+[node name="ColdRack1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("6")
+centered = false
+position = Vector2(236, 172)
+
+[node name="Look1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(321, 236)
+script = ExtResource("7")
+verb = "Look at the rack"
+lines = PackedStringArray("Four trays. Two are taken. The tags say names, a floor and an hour.")
+grab = Vector2(80, 56)
+label_at = Vector2(0, -24)
+reach = 26.0
+
+[node name="ColdRack2" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("6")
+centered = false
+position = Vector2(430, 172)
+flip_h = true
+
+[node name="Gurney1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("8")
+centered = false
+position = Vector2(636, 240)
+
+[node name="Look2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(704, 262)
+script = ExtResource("7")
+verb = "Look at the stretcher"
+lines = PackedStringArray("Wiped down. Not well.")
+grab = Vector2(60, 24)
+label_at = Vector2(0, -24)
+reach = 26.0
+
+[node name="PaperList1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("9")
+centered = false
+position = Vector2(796, 176)
+
+[node name="Look3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(808, 194)
+script = ExtResource("7")
+verb = "Read the list"
+lines = PackedStringArray("Names, floors, hours. Four lines only say \"unknown\". Next to one of them: \"moved?\"")
+grab = Vector2(16, 22)
+label_at = Vector2(0, -24)
+reach = 26.0
+
+[node name="CoolerFan1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("10")
+centered = false
+position = Vector2(620, 126)
+
+[node name="SteelSink1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("11")
+centered = false
+position = Vector2(862, 220)
+
+[node name="Shelf" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(896, 280)
+script = ExtResource("12")
+what = "shelf"
+holds = PackedStringArray("disinfectant", "sheet", "sheet")
+reach = 26.0
+label_at = Vector2(0, -22)
+grab = Vector2(24, 24)
+
+[node name="Lamp1Case" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 316.0
+offset_top = 112.0
+offset_right = 344.0
+offset_bottom = 115.0
+color = Color(0.184, 0.204, 0.235, 1)
+
+[node name="Lamp1Shine" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 319.0
+offset_top = 115.0
+offset_right = 341.0
+offset_bottom = 118.0
+color = Color(0.86, 0.97, 1, 1)
+
+[node name="Lamp1" type="Node2D" parent="."]
+position = Vector2(330, 117)
+script = ExtResource("13")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.65
+shine = NodePath("../Lamp1Shine")
+reach = 380.0
+spread = 1.4
+flicker = 0.0
+switched_on = false
+
+[node name="Lamp2Case" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 786.0
+offset_top = 112.0
+offset_right = 814.0
+offset_bottom = 115.0
+color = Color(0.184, 0.204, 0.235, 1)
+
+[node name="Lamp2Shine" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 789.0
+offset_top = 115.0
+offset_right = 811.0
+offset_bottom = 118.0
+color = Color(0.86, 0.97, 1, 1)
+
+[node name="Lamp2" type="Node2D" parent="."]
+position = Vector2(800, 117)
+script = ExtResource("13")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.6
+shine = NodePath("../Lamp2Shine")
+reach = 380.0
+spread = 1.4
+flicker = 0.25
+switched_on = false
+
+[node name="Switch1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(214, 212)
+script = ExtResource("14")
+what = "lights"
+lights = Array[NodePath]([NodePath("../Lamp1"), NodePath("../Lamp2")])
+reach = 22.0
+label_at = Vector2(0, -14)
+grab = Vector2(10, 12)
+
+[node name="Litter1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(939, 316)
+script = ExtResource("15")
+kind = "news"
+
+[node name="Litter2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(821, 314)
+script = ExtResource("15")
+kind = "takeout"
+
+[node name="Litter3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(425, 315)
+script = ExtResource("15")
+kind = "bag"

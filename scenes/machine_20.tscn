@@ -1,0 +1,219 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/outlet.gd" id="outlet"]
+[ext_resource type="Script" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/wall_machine_20.png" id="2"]
+[ext_resource type="Texture2D" path="res://art/door.png" id="3"]
+[ext_resource type="Script" path="res://scripts/room_door.gd" id="4"]
+[ext_resource type="Texture2D" path="res://art/evidence_boxes.png" id="5"]
+[ext_resource type="Script" path="res://scripts/stash.gd" id="6"]
+[ext_resource type="Texture2D" path="res://art/fuse_wall.png" id="7"]
+[ext_resource type="Texture2D" path="res://art/cable_reel.png" id="8"]
+[ext_resource type="Script" path="res://scripts/generator.gd" id="9"]
+[ext_resource type="Script" path="res://scripts/note.gd" id="10"]
+[ext_resource type="Texture2D" path="res://art/folding_chairs.png" id="11"]
+[ext_resource type="Texture2D" path="res://art/switch_cabinet.png" id="12"]
+[ext_resource type="Script" path="res://scripts/pixel_light.gd" id="13"]
+[ext_resource type="Script" path="res://scripts/light_switch.gd" id="14"]
+[ext_resource type="Script" path="res://scripts/litter.gd" id="15"]
+[ext_resource type="Shader" path="res://shaders/sway.gdshader" id="16"]
+
+[sub_resource type="ShaderMaterial" id="sway"]
+shader = ExtResource("16")
+
+[sub_resource type="ShaderMaterial" id="sway_fig"]
+shader = ExtResource("16")
+shader_parameter/strength = 1.8
+shader_parameter/speed = 0.7
+
+[node name="Machineroom" type="Node2D"]
+visibility_layer = 15
+script = ExtResource("1")
+place_name = "Machine room"
+floor_number = 20
+width = 900.0
+walk_from = 66.0
+walk_to = 834.0
+window_top = 139.0
+ceiling = 112.0
+city_y = 128.0
+gloom = 0.02
+reflection = 0.7
+lamps_work_by_day = true
+power = false
+section = "res://scenes/hall_20_south.tscn"
+
+[node name="Wall" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("2")
+centered = false
+position = Vector2(0, 0)
+
+[node name="Outlet1" type="Node2D" parent="."]
+position = Vector2(253, 275)
+script = ExtResource("outlet")
+
+[node name="Outlet2" type="Node2D" parent="."]
+position = Vector2(691, 275)
+script = ExtResource("outlet")
+
+[node name="FrontDoor" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("3")
+centered = false
+position = Vector2(760, 145)
+
+[node name="ToHallway" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(789, 200)
+script = ExtResource("4")
+where = "Leave"
+leads_to = "res://scenes/hall_20_south.tscn"
+arrive_at = "FromMachine"
+label_at = Vector2(0, -48)
+
+[node name="WayIn" type="Marker2D" parent="."]
+position = Vector2(789, 316)
+
+[node name="EvidenceBoxes1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("5")
+centered = false
+position = Vector2(60, 244)
+
+[node name="Stash1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(100, 270)
+script = ExtResource("6")
+what = "boxes"
+holds = PackedStringArray("batteries", "cloth")
+reach = 30.0
+label_at = Vector2(0, -22)
+grab = Vector2(24, 24)
+
+[node name="FuseWall1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("7")
+centered = false
+position = Vector2(90, 146)
+
+[node name="CableReel1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("8")
+centered = false
+position = Vector2(200, 258)
+
+[node name="Generator" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(360, 274)
+script = ExtResource("9")
+
+[node name="Note1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(444, 190)
+script = ExtResource("10")
+title = "On the wall"
+text = "GENERATOR, FLOOR 20
+1. Spark plug in.
+2. Pull the cord hard.
+The elevator stops at 20
+only while this runs.
+
+PD: nobody touches this without
+a second officer at the door.
+The spare plug is in the mail
+room, with everything else."
+
+[node name="FoldingChairs1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("11")
+centered = false
+position = Vector2(480, 238)
+
+[node name="SwitchCabinet1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("12")
+centered = false
+position = Vector2(620, 188)
+
+[node name="Lamp1Case" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 286.0
+offset_top = 112.0
+offset_right = 314.0
+offset_bottom = 115.0
+color = Color(0.184, 0.204, 0.235, 1)
+
+[node name="Lamp1Shine" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 289.0
+offset_top = 115.0
+offset_right = 311.0
+offset_bottom = 118.0
+color = Color(0.86, 0.97, 1, 1)
+
+[node name="Lamp1" type="Node2D" parent="."]
+position = Vector2(300, 117)
+script = ExtResource("13")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.95
+shine = NodePath("../Lamp1Shine")
+reach = 380.0
+spread = 1.4
+flicker = 0.2
+switched_on = true
+
+[node name="Lamp2Case" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 576.0
+offset_top = 112.0
+offset_right = 604.0
+offset_bottom = 115.0
+color = Color(0.184, 0.204, 0.235, 1)
+
+[node name="Lamp2Shine" type="ColorRect" parent="."]
+visibility_layer = 5
+offset_left = 579.0
+offset_top = 115.0
+offset_right = 601.0
+offset_bottom = 118.0
+color = Color(0.86, 0.97, 1, 1)
+
+[node name="Lamp2" type="Node2D" parent="."]
+position = Vector2(590, 117)
+script = ExtResource("13")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.95
+shine = NodePath("../Lamp2Shine")
+reach = 380.0
+spread = 1.4
+flicker = 0.0
+switched_on = false
+
+[node name="Switch1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(742, 212)
+script = ExtResource("14")
+what = "lights"
+lights = Array[NodePath]([NodePath("../Lamp1"), NodePath("../Lamp2")])
+reach = 22.0
+label_at = Vector2(0, -14)
+grab = Vector2(10, 12)
+
+[node name="Litter1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(522, 310)
+script = ExtResource("15")
+kind = "sock"
+
+[node name="Litter2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(123, 311)
+script = ExtResource("15")
+kind = "sock"
+
+[node name="Litter3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(184, 316)
+script = ExtResource("15")
+kind = "cup"

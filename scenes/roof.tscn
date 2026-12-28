@@ -1,0 +1,413 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/wall_roof.png" id="2"]
+[ext_resource type="Script" path="res://scripts/window_light.gd" id="3"]
+[ext_resource type="Texture2D" path="res://art/stair_door.png" id="4"]
+[ext_resource type="Script" path="res://scripts/roof_door.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/pixel_light.gd" id="6"]
+[ext_resource type="Texture2D" path="res://art/water_tank.png" id="7"]
+[ext_resource type="Script" path="res://scripts/faucet.gd" id="8"]
+[ext_resource type="Script" path="res://scripts/look_at.gd" id="9"]
+[ext_resource type="Texture2D" path="res://art/air_unit.png" id="10"]
+[ext_resource type="Script" path="res://scripts/stash.gd" id="11"]
+[ext_resource type="Texture2D" path="res://art/mast.png" id="12"]
+[ext_resource type="Script" path="res://scripts/army_rope.gd" id="13"]
+[ext_resource type="Texture2D" path="res://art/laundry_rack.png" id="14"]
+[ext_resource type="Texture2D" path="res://art/lounge_chair.png" id="15"]
+[ext_resource type="Texture2D" path="res://art/table_lux.png" id="16"]
+[ext_resource type="Texture2D" path="res://art/mattress.png" id="17"]
+[ext_resource type="Script" path="res://scripts/bed.gd" id="18"]
+[ext_resource type="Script" path="res://scripts/note.gd" id="20"]
+[ext_resource type="Texture2D" path="res://art/razor_wire.png" id="21"]
+[ext_resource type="Script" path="res://scripts/helicopter.gd" id="22"]
+[ext_resource type="Texture2D" path="res://art/sandbags.png" id="23"]
+[ext_resource type="Texture2D" path="res://art/floodlight.png" id="25"]
+[ext_resource type="Texture2D" path="res://art/field_radio.png" id="26"]
+[ext_resource type="Texture2D" path="res://art/mre_box.png" id="26_mwvmk"]
+[ext_resource type="Texture2D" path="res://art/ammo.png" id="27"]
+[ext_resource type="Texture2D" path="res://art/cable_reel.png" id="27_bpi2q"]
+[ext_resource type="Texture2D" path="res://art/rubbish.png" id="28_vll6l"]
+[ext_resource type="Script" path="res://scripts/litter.gd" id="29_3r4q7"]
+[ext_resource type="Texture2D" path="res://art/papers.png" id="30_c2jed"]
+[ext_resource type="Texture2D" path="res://art/flare_locker.png" id="31_flare"]
+
+[node name="Roof" type="Node2D" unique_id=491917887]
+visibility_layer = 15
+script = ExtResource("1")
+width = 2700.0
+place_name = "Roof"
+floor_number = 0
+walk_from = 66.0
+walk_to = 2640.0
+window_top = 0.0
+ceiling = 0.0
+city_y = 128.0
+city_x = 500.0
+outdoors = true
+gloom = 1.0
+reflection = 0.0
+steps = PackedVector2Array()
+near_things = PackedStringArray()
+
+[node name="Wall" type="Sprite2D" parent="." unique_id=143094323]
+texture = ExtResource("2")
+centered = false
+
+[node name="Air" type="Node2D" parent="." unique_id=83613661]
+script = ExtResource("3")
+panes = PackedVector2Array(290, 2700)
+open = 0.4
+
+[node name="Door" type="Sprite2D" parent="." unique_id=1038418008]
+position = Vector2(150, 134)
+texture = ExtResource("4")
+centered = false
+
+[node name="ToStairs" type="Node2D" parent="." unique_id=860964852]
+position = Vector2(188, 200)
+script = ExtResource("5")
+leads_to = "res://scenes/roof_access.tscn"
+kept_by = "card"
+reader = Vector2(54, 2)
+arrive_at = "FromRoof"
+label_at = Vector2(0, -50)
+mark_at = Vector2(22, 43)
+grab = Vector2(38, 80)
+
+[node name="FromBelow" type="Marker2D" parent="." unique_id=250702417]
+position = Vector2(188, 316)
+
+[node name="DoorLamp" type="Node2D" parent="." unique_id=356820885]
+position = Vector2(188, 126)
+script = ExtResource("6")
+kind = 1
+color = Color(1, 0.75, 0.45, 1)
+energy = 0.7
+reach = 70.0
+
+[node name="Tank" type="Sprite2D" parent="." unique_id=1803009070]
+position = Vector2(340, 150)
+texture = ExtResource("7")
+centered = false
+
+[node name="Tap1" type="Node2D" parent="." unique_id=330876482]
+position = Vector2(444, 254)
+script = ExtResource("8")
+own_water = true
+falls_from = Vector2(6, 0)
+falls = 30.0
+counter_y = 284.0
+reach = 24.0
+label_at = Vector2(0, -60)
+grab = Vector2(24, 28)
+
+[node name="TapPipe" type="ColorRect" parent="." unique_id=1015731522]
+offset_left = 440.0
+offset_top = 252.0
+offset_right = 452.0
+offset_bottom = 255.0
+color = Color(0.365, 0.388, 0.42, 1)
+
+[node name="LookTank" type="Node2D" parent="." unique_id=1084582559]
+position = Vector2(390, 200)
+script = ExtResource("9")
+verb = "Look at the tank"
+lines = PackedStringArray("Rain water. Half full, and nobody turned it off.")
+reach = 22.0
+label_at = Vector2(0, -40)
+grab = Vector2(50, 50)
+
+[node name="Unit1" type="Sprite2D" parent="." unique_id=492210436]
+position = Vector2(560, 228)
+texture = ExtResource("10")
+centered = false
+
+[node name="Unit2" type="Sprite2D" parent="." unique_id=449769557]
+position = Vector2(690, 228)
+texture = ExtResource("10")
+centered = false
+
+[node name="Stash1" type="Node2D" parent="." unique_id=1291018357]
+position = Vector2(746, 262)
+script = ExtResource("11")
+what = "air unit"
+holds = PackedStringArray("spark_plug", "scrap_metal")
+reach = 30.0
+label_at = Vector2(0, -30)
+grab = Vector2(50, 34)
+
+[node name="FlareLocker1" type="Sprite2D" parent="."]
+position = Vector2(798, 184)
+texture = ExtResource("31_flare")
+centered = false
+
+[node name="FlareLocker" type="Node2D" parent="."]
+position = Vector2(825, 242)
+script = ExtResource("11")
+what = "flare locker, broken open"
+holds = PackedStringArray("flare")
+reach = 28.0
+label_at = Vector2(0, -30)
+grab = Vector2(27, 56)
+
+[node name="FlareGlow" type="Node2D" parent="."]
+position = Vector2(825, 178)
+script = ExtResource("6")
+kind = 1
+color = Color(1, 0.3, 0.2, 1)
+energy = 0.5
+reach = 34.0
+needs_power = false
+
+[node name="Mast" type="Sprite2D" parent="." unique_id=11729525]
+position = Vector2(850, 150)
+texture = ExtResource("12")
+centered = false
+
+[node name="LookMast" type="Node2D" parent="." unique_id=2025531306]
+position = Vector2(887, 230)
+script = ExtResource("9")
+verb = "Look at the mast"
+lines = PackedStringArray("Every phone in the building hangs on this. The light on the box is still green.", "Somebody tied a second cable to it. It goes down into the elevator shaft.")
+reach = 26.0
+label_at = Vector2(0, -60)
+grab = Vector2(36, 60)
+
+[node name="MastLight" type="ColorRect" parent="." unique_id=796789060]
+visibility_layer = 5
+offset_left = 884.0
+offset_top = 152.0
+offset_right = 887.0
+offset_bottom = 155.0
+color = Color(0.753, 0.314, 0.235, 1)
+
+[node name="MastGlow" type="Node2D" parent="." unique_id=649219109]
+position = Vector2(886, 154)
+script = ExtResource("6")
+kind = 1
+color = Color(1, 0.3, 0.22, 1)
+energy = 0.5
+reach = 26.0
+needs_power = false
+
+[node name="RoofRope" type="Node2D" parent="." unique_id=808590671]
+position = Vector2(960, 262)
+script = ExtResource("13")
+leads_to = "res://scenes/hall_26_north.tscn"
+arrive_at = "FromRope"
+above = true
+reach = 30.0
+label_at = Vector2(0, -50)
+grab = Vector2(26, 30)
+
+[node name="FromRope" type="Marker2D" parent="." unique_id=2099174194]
+position = Vector2(960, 316)
+
+[node name="LaundryRack" type="Sprite2D" parent="." unique_id=384750199]
+position = Vector2(1000, 232)
+texture = ExtResource("14")
+centered = false
+
+[node name="Chair" type="Sprite2D" parent="." unique_id=2099245211]
+position = Vector2(1090, 241)
+texture = ExtResource("15")
+centered = false
+
+[node name="Table" type="Sprite2D" parent="." unique_id=113524318]
+position = Vector2(1160, 267)
+texture = ExtResource("16")
+centered = false
+
+[node name="Stash2" type="Node2D" parent="." unique_id=443075541]
+position = Vector2(1200, 262)
+script = ExtResource("11")
+what = "table"
+holds = PackedStringArray("water", "beans", "cigarettes", "batteries", "bandage", "sheet")
+reach = 24.0
+label_at = Vector2(0, -24)
+
+[node name="Bag" type="Sprite2D" parent="." unique_id=1160812338]
+visibility_layer = 3
+position = Vector2(1267, 274)
+texture = ExtResource("17")
+centered = false
+
+[node name="Sleep1" type="Node2D" parent="." unique_id=549260136]
+position = Vector2(1323, 280)
+script = ExtResource("18")
+quality = 0.4
+reach = 44.0
+label_at = Vector2(0, -46)
+grab = Vector2(56, 24)
+
+[node name="Note1" type="Node2D" parent="." unique_id=619113811]
+position = Vector2(1429, 270)
+script = ExtResource("20")
+title = "Taped to the parapet"
+text = "DAY 2. The helicopter came.
+It circled twice. I waved.
+The pilot waved back with
+exactly the same hand.
+I did not get in."
+grab = Vector2(12, 12)
+
+[node name="LookOut" type="Node2D" parent="." unique_id=1209904801]
+position = Vector2(1584, 236)
+script = ExtResource("9")
+verb = "Look over the edge"
+lines = PackedStringArray("Twenty-six floors. The street is full of cars, and all of their doors are open.", "On other roofs people stand in rows. None of them moves.")
+reach = 50.0
+label_at = Vector2(0, -50)
+grab = Vector2(60, 30)
+
+[node name="Wire1" type="Sprite2D" parent="." unique_id=1236899004]
+position = Vector2(1690, 221)
+texture = ExtResource("21")
+centered = false
+
+[node name="Wire2" type="Sprite2D" parent="." unique_id=436349046]
+position = Vector2(1990, 221)
+texture = ExtResource("21")
+centered = false
+
+[node name="Wire3" type="Sprite2D" parent="." unique_id=1887132952]
+position = Vector2(2290, 221)
+texture = ExtResource("21")
+centered = false
+
+[node name="Helicopter" type="Node2D" parent="." unique_id=1477131374]
+position = Vector2(2010, 292)
+script = ExtResource("22")
+
+[node name="Sandbags1" type="Sprite2D" parent="." unique_id=1798400582]
+position = Vector2(1494, 216)
+texture = ExtResource("23")
+centered = false
+
+[node name="Sandbags2" type="Sprite2D" parent="." unique_id=2127642417]
+position = Vector2(2440, 216)
+texture = ExtResource("23")
+centered = false
+
+[node name="Floodlight1" type="Sprite2D" parent="." unique_id=1532949507]
+position = Vector2(1571, 149)
+texture = ExtResource("25")
+centered = false
+
+[node name="Floodlight2" type="Sprite2D" parent="." unique_id=298947776]
+position = Vector2(2648, 148)
+texture = ExtResource("25")
+centered = false
+
+[node name="Flood1" type="Node2D" parent="." unique_id=1365855220]
+position = Vector2(1592, 156)
+script = ExtResource("6")
+color = Color(0.92, 0.96, 1, 1)
+energy = 0.95
+reach = 420.0
+spread = 1.2
+switched_on = false
+needs_power = false
+
+[node name="Flood2" type="Node2D" parent="." unique_id=2060184330]
+position = Vector2(2669, 155)
+script = ExtResource("6")
+color = Color(0.92, 0.96, 1, 1)
+energy = 0.95
+reach = 420.0
+spread = 1.2
+switched_on = false
+needs_power = false
+
+[node name="FieldRadio" type="Sprite2D" parent="." unique_id=1851009813]
+position = Vector2(2367, 247)
+texture = ExtResource("26")
+centered = false
+
+[node name="LookRadio" type="Node2D" parent="." unique_id=397018706]
+position = Vector2(2405, 266)
+script = ExtResource("9")
+verb = "Listen to the headset"
+lines = PackedStringArray("A voice reads numbers. Then my floor. Then numbers.")
+reach = 26.0
+label_at = Vector2(0, -30)
+grab = Vector2(36, 36)
+
+[node name="AmmoPile" type="Sprite2D" parent="." unique_id=745438348]
+position = Vector2(2514, 266)
+texture = ExtResource("27")
+centered = false
+
+[node name="Stash4" type="Node2D" parent="." unique_id=197389976]
+position = Vector2(2572, 286)
+script = ExtResource("11")
+what = "military crates"
+holds = PackedStringArray("beans", "water", "bandage", "batteries", "n95")
+reach = 40.0
+label_at = Vector2(0, -30)
+grab = Vector2(58, 24)
+
+[node name="Note2" type="Node2D" parent="." unique_id=404098030]
+position = Vector2(1524, 262)
+script = ExtResource("20")
+title = "Order, pinned to a sandbag"
+text = "LANDING ZONE ROOK
+All units pull back.
+Nobody lands here without
+a signal flare. Light it up
+here, not in a window. Then
+we stay for three days.
+One is in the red locker.
+Do not open the stairs
+to anyone who knocks
+in a pattern."
+grab = Vector2(12, 12)
+
+[node name="MreBox" type="Sprite2D" parent="." unique_id=1496425365]
+visibility_layer = 3
+position = Vector2(1710, 266)
+texture = ExtResource("26_mwvmk")
+centered = false
+
+[node name="Stash" type="Node2D" parent="." unique_id=465240469]
+position = Vector2(1734, 283.5)
+script = ExtResource("11")
+what = "ration box"
+holds = PackedStringArray()
+reach = 30.0
+label_at = Vector2(0, -30)
+grab = Vector2(24, 17.5)
+
+[node name="CableReel1" type="Sprite2D" parent="." unique_id=603889182]
+position = Vector2(1458, 254)
+texture = ExtResource("27_bpi2q")
+centered = false
+
+[node name="Rubbish" type="Sprite2D" parent="." unique_id=1776109879]
+visibility_layer = 3
+position = Vector2(499, 257)
+texture = ExtResource("28_vll6l")
+centered = false
+
+[node name="Stash3" type="Node2D" parent="." unique_id=1464866310]
+position = Vector2(538, 279)
+script = ExtResource("11")
+what = "rubbish"
+holds = PackedStringArray()
+reach = 30.0
+label_at = Vector2(0, -30)
+grab = Vector2(39, 22)
+
+[node name="Litter1" type="Node2D" parent="." unique_id=289025801]
+position = Vector2(600, 312)
+script = ExtResource("29_3r4q7")
+kind = "news"
+reach = 46.0
+label_at = Vector2(0, -26)
+
+[node name="Papers" type="Sprite2D" parent="." unique_id=1805851995]
+visibility_layer = 3
+position = Vector2(255, 303)
+texture = ExtResource("30_c2jed")
+centered = false

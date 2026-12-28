@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/balcony.png" id="2"]
+[ext_resource type="Script" path="res://scripts/window_light.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/pixel_light.gd" id="4"]
+
+[node name="Balcony" type="Node2D"]
+visibility_layer = 15
+script = ExtResource("1")
+place_name = "Balcony"
+floor_number = 25
+width = 640.0
+walk_from = 250.0
+walk_to = 350.0
+window_top = 0.0
+ceiling = 0.0
+city_y = 128.0
+city_x = 735.0
+gloom = 1.0
+reflection = 0.0
+outdoors = true
+floor_top = 306.0
+floor_bottom = 400.0
+
+[node name="Building" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("2")
+centered = false
+position = Vector2(0, 0)
+
+[node name="Air" type="Node2D" parent="."]
+script = ExtResource("3")
+panes = PackedVector2Array(240, 356)
+open = 0.4
+
+[node name="FromInside" type="Node2D" parent="."]
+position = Vector2(262, 300)
+script = ExtResource("4")
+kind = 1
+color = Color(1, 0.78, 0.5, 1)
+energy = 0.9
+reach = 26.0
+
+[node name="WayIn" type="Marker2D" parent="."]
+position = Vector2(312, 316)

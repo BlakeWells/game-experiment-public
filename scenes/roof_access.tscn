@@ -1,0 +1,324 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://art/beacon_red.png" id="modern_1"]
+[ext_resource type="Texture2D" path="res://art/beacon_red_lit.png" id="modern_2"]
+[ext_resource type="Script" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/wall_roof_access.png" id="2"]
+[ext_resource type="Script" path="res://scripts/room_door.gd" id="room_door"]
+[ext_resource type="Texture2D" path="res://art/file_cabinet.png" id="4"]
+[ext_resource type="Script" path="res://scripts/stash.gd" id="5"]
+[ext_resource type="Texture2D" path="res://art/mattress.png" id="6"]
+[ext_resource type="Script" path="res://scripts/bed.gd" id="7"]
+[ext_resource type="Script" path="res://scripts/note.gd" id="9"]
+[ext_resource type="Texture2D" path="res://art/ammo.png" id="10"]
+[ext_resource type="Texture2D" path="res://art/lamp.png" id="11"]
+[ext_resource type="Script" path="res://scripts/pixel_light.gd" id="12"]
+[ext_resource type="Texture2D" path="res://art/stair_door.png" id="13"]
+[ext_resource type="Script" path="res://scripts/roof_door.gd" id="15"]
+[ext_resource type="Texture2D" path="res://art/exit_sign.png" id="16"]
+[ext_resource type="Texture2D" path="res://art/intercom.png" id="17"]
+[ext_resource type="Script" path="res://scripts/intercom.gd" id="18"]
+[ext_resource type="Script" path="res://scripts/litter.gd" id="19"]
+[ext_resource type="Shader" path="res://shaders/sway.gdshader" id="20"]
+[ext_resource type="Texture2D" path="res://art/lift_door_l.png" id="21"]
+[ext_resource type="Texture2D" path="res://art/lift_door_r.png" id="22"]
+[ext_resource type="Script" path="res://scripts/pixel_text.gd" id="23"]
+[ext_resource type="Script" path="res://scripts/lift.gd" id="24"]
+[ext_resource type="Texture2D" path="res://art/hand_slide.png" id="blood_hand_slide"]
+
+[sub_resource type="ShaderMaterial" id="sway"]
+shader = ExtResource("20")
+
+[sub_resource type="ShaderMaterial" id="sway_fig"]
+shader = ExtResource("20")
+shader_parameter/strength = 1.8
+shader_parameter/speed = 0.7
+
+[node name="RoofAccess" type="Node2D"]
+visibility_layer = 15
+script = ExtResource("1")
+place_name = "Below the roof"
+floor_number = 27
+width = 900.0
+walk_from = 66.0
+walk_to = 824.0
+window_top = 139.0
+ceiling = 112.0
+city_y = 128.0
+gloom = 0.03
+reflection = 0.0
+haze = 1.0
+lamps_work_by_day = true
+power = true
+near_things = PackedStringArray("pipe 520")
+
+[node name="Wall" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("2")
+centered = false
+position = Vector2(0, 0)
+
+[node name="ModernBeaconRed1" type="Sprite2D" parent="."]
+visibility_layer = 1
+position = Vector2(251, 118)
+texture = ExtResource("modern_1")
+centered = false
+
+[node name="ModernBeaconRedShine1" type="Sprite2D" parent="."]
+visibility_layer = 4
+position = Vector2(251, 118)
+texture = ExtResource("modern_2")
+centered = false
+
+[node name="ModernBeaconRedBeaconRedLight1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(260, 127)
+script = ExtResource("12")
+kind = 1
+color = Color(1, 0.2, 0.14, 1)
+energy = 0.5
+reach = 52.0
+needs_power = false
+pulse = 2.0
+shine = NodePath("../ModernBeaconRedShine1")
+
+[node name="DownDoor" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("13")
+centered = false
+position = Vector2(64, 132)
+
+[node name="ToSite" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(102, 200)
+script = ExtResource("room_door")
+where = "Go down to the site"
+leads_to = "res://scenes/site_north.tscn"
+arrive_at = "FromAbove"
+grab = Vector2(38, 80)
+mark_at = Vector2(22, 43)
+label_at = Vector2(0, -50)
+
+[node name="FromSite" type="Marker2D" parent="."]
+position = Vector2(102, 316)
+
+[node name="LiftFrame" type="ColorRect" parent="."]
+visibility_layer = 1
+offset_left = 208.0
+offset_top = 155.0
+offset_right = 308.0
+offset_bottom = 293.0
+mouse_filter = 2
+color = Color(0.137, 0.153, 0.169, 1)
+
+[node name="LiftFrameEdge" type="ColorRect" parent="."]
+visibility_layer = 1
+offset_left = 208.0
+offset_top = 155.0
+offset_right = 308.0
+offset_bottom = 156.0
+mouse_filter = 2
+color = Color(0.302, 0.329, 0.353, 1)
+
+[node name="LiftSign" type="ColorRect" parent="."]
+visibility_layer = 1
+offset_left = 240.0
+offset_top = 137.0
+offset_right = 276.0
+offset_bottom = 151.0
+mouse_filter = 2
+color = Color(0.078, 0.09, 0.102, 1)
+
+[node name="LiftDoorLeft" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("21")
+centered = false
+position = Vector2(213, 160)
+
+[node name="LiftDoorRight" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("22")
+centered = false
+position = Vector2(258, 160)
+
+[node name="LiftDisplay" type="Node2D" parent="." groups=["needs_power"]]
+visibility_layer = 1
+position = Vector2(245, 143)
+script = ExtResource("23")
+text = "v 24"
+color = Color(0.851, 0.604, 0.306, 1)
+
+[node name="LookLift" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(258, 200)
+script = ExtResource("24")
+grab = Vector2(54, 74)
+label_at = Vector2(0, -30)
+left = NodePath("../LiftDoorLeft")
+right = NodePath("../LiftDoorRight")
+display = NodePath("../LiftDisplay")
+
+[node name="FromLift" type="Marker2D" parent="."]
+position = Vector2(258, 316)
+
+[node name="Locker1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("4")
+centered = false
+position = Vector2(152, 241)
+
+[node name="Stash1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(170, 262)
+script = ExtResource("5")
+what = "filing cabinet"
+holds = PackedStringArray("batteries", "bandage")
+reach = 26.0
+label_at = Vector2(0, -50)
+grab = Vector2(18, 28)
+
+[node name="Cot" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("6")
+centered = false
+position = Vector2(330, 274)
+
+[node name="Sleep1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(386, 280)
+script = ExtResource("7")
+quality = 0.4
+reach = 36.0
+label_at = Vector2(0, -46)
+grab = Vector2(56, 20)
+
+[node name="Marks" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("blood_hand_slide")
+centered = false
+position = Vector2(500, 190)
+
+[node name="Note1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(420, 196)
+script = ExtResource("9")
+title = "Scratched into the plaster"
+text = "DAY 1. The door wants a\ncard. The sergeant had it.\nHe went down to 20 to get\nthe others and told me to\nwait right here.\n\nDAY 3. He knocks. He has\nno card, he says."
+
+[node name="Crate" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("10")
+centered = false
+position = Vector2(524, 250)
+
+[node name="Stash2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(582, 272)
+script = ExtResource("5")
+what = "crate"
+holds = PackedStringArray("water", "beans")
+reach = 30.0
+label_at = Vector2(0, -30)
+grab = Vector2(56, 24)
+
+[node name="Lamp1" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("11")
+centered = false
+position = Vector2(448, 112)
+
+[node name="Lamp1Light" type="Node2D" parent="."]
+position = Vector2(456, 114)
+script = ExtResource("12")
+color = Color(0.86, 0.97, 1, 1)
+energy = 0.6
+reach = 330.0
+flicker = 0.3
+
+[node name="Lamp2" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("11")
+centered = false
+position = Vector2(700, 112)
+
+[node name="Lamp2Light" type="Node2D" parent="."]
+position = Vector2(708, 114)
+script = ExtResource("12")
+color = Color(1, 0.78, 0.5, 1)
+energy = 0.6
+reach = 330.0
+
+[node name="DoorPic" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("13")
+centered = false
+position = Vector2(750, 132)
+
+[node name="RoofDoor" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(788, 200)
+script = ExtResource("15")
+where = "Go out onto the roof"
+leads_to = "res://scenes/roof.tscn"
+arrive_at = "FromBelow"
+kept_by = "card"
+reader = Vector2(54, 2)
+grab = Vector2(42, 84)
+label_at = Vector2(0, -50)
+mark_at = Vector2(0, 10)
+
+[node name="FromRoof" type="Marker2D" parent="."]
+position = Vector2(788, 316)
+
+[node name="ExitSign" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("16")
+centered = false
+position = Vector2(779, 112)
+
+[node name="Glow" type="Node2D" parent="."]
+position = Vector2(788, 119)
+script = ExtResource("12")
+kind = 1
+color = Color(0.85, 0.2, 0.14, 1)
+energy = 0.6
+reach = 40.0
+needs_power = false
+
+[node name="Box" type="Sprite2D" parent="."]
+visibility_layer = 1
+texture = ExtResource("17")
+centered = false
+position = Vector2(684, 196)
+
+[node name="DoorIntercom" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(692, 210)
+script = ExtResource("18")
+label_at = Vector2(0, -40)
+grab = Vector2(16, 22)
+reach = 30.0
+
+[node name="Litter1" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(400, 307)
+script = ExtResource("19")
+kind = "paper"
+
+[node name="Litter2" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(439, 311)
+script = ExtResource("19")
+kind = "can"
+
+[node name="Litter3" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(352, 316)
+script = ExtResource("19")
+kind = "cup"
+
+[node name="Litter4" type="Node2D" parent="."]
+visibility_layer = 1
+position = Vector2(315, 304)
+script = ExtResource("19")
+kind = "rag"
